@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 36px 16px;
+    min-height: 100vh;
+    background-color: #eef2f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.1);
+}
+
+.the-form header {
+    background-color: #0f766e;
+    color: #ffffff;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+form {
+    padding: 24px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom-nhap {
+    margin-bottom: 16px;
+}
+
+.nhom-nhap label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.nhom-nhap input,
+.nhom-nhap select,
+.nhom-nhap textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1e293b;
+    background-color: #ffffff;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nhom-nhap input:focus,
+.nhom-nhap select:focus,
+.nhom-nhap textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.nhom-nhap textarea {
+    resize: vertical;
+}
+
+.nhom-kiem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.nhom-kiem input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+    cursor: pointer;
+    margin: 0;
+}
+
+.nhom-kiem label {
+    font-size: 13.5px;
+    color: #334155;
+    cursor: pointer;
+}
+
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-gui {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+.btn-gui:hover {
+    background-color: #0d625b;
+}
+
+.btn-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.btn-nhap-lai:hover {
+    background-color: #cbd5e1;
+}
+
+@media screen and (max-width: 560px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
