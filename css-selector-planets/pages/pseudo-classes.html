@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4 · Sao Hỏa — CSS Pseudo-classes</title>
+    <link rel="stylesheet" href="../css/space.css">
+    <style>
+        .hover-demo-btn {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid #2563eb;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .hover-demo-btn:hover { background: #2563eb; color: #ffffff; transform: scale(1.04); }
+        .hover-demo-btn:active { transform: scale(0.96); }
+        .focus-demo-input:focus { outline: none; border-color: #16a34a; background: #f0fdf4; }
+        .check-demo:checked + span { color: #16a34a; font-weight: 700; text-decoration: line-through; }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="combinators.html" class="btn">← Bài 3: Tổ hợp</a>
+            <a href="pseudo-elements.html" class="btn btn-primary">Bài 5: Phần tử giả →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn active">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-pseudo-classes"></span>
+                </div>
+                <div>
+                    <h1>Bài 4 · Sao Hỏa — Lớp Giả (Pseudo-classes)</h1>
+                    <p>Bắt đầu bằng <strong>1 dấu hai chấm <code>:</code></strong>. Lớp giả chọn phần tử theo trạng thái tương tác (<code>:hover</code>, <code>:focus</code>, <code>:checked</code>) hoặc theo vị trí/điều kiện (<code>:nth-child()</code>, <code>:not()</code>, <code>:has()</code>).</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="pseudo-classes" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Các nhóm Pseudo-classes quan trọng</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Nhóm</th>
+                        <th>Công dụng</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>:hover</code>, <code>:active</code>, <code>:focus</code></td>
+                        <td>Tương tác</td>
+                        <td>Di chuột qua, nhấn giữ chuột, hoặc đang đặt con trỏ nhập liệu.</td>
+                    </tr>
+                    <tr>
+                        <td><code>:checked</code>, <code>:disabled</code></td>
+                        <td>Form</td>
+                        <td>Checkbox/radio đang được tick hoặc ô nhập liệu đang bị vô hiệu hóa.</td>
+                    </tr>
+                    <tr>
+                        <td><code>:first-child</code>, <code>:last-child</code></td>
+                        <td>Vị trí</td>
+                        <td>Phần tử con đầu tiên hoặc cuối cùng trong cùng 1 phần tử cha.</td>
+                    </tr>
+                    <tr>
+                        <td><code>:nth-child(n)</code></td>
+                        <td>Chu kỳ</td>
+                        <td>Ví dụ: <code>odd</code> (lẻ), <code>even</code> (chẵn), <code>3n</code> (mỗi phần tử thứ 3).</td>
+                    </tr>
+                    <tr>
+                        <td><code>:not(sel)</code> &amp; <code>:is(sel1, sel2)</code></td>
+                        <td>Logic</td>
+                        <td>Loại trừ phần tử hoặc gom gọn nhiều selector trùng lặp.</td>
+                    </tr>
+                    <tr>
+                        <td><code>:has(sel)</code></td>
+                        <td>Bộ chọn cha</td>
+                        <td>Chọn phần tử cha nếu bên trong nó có chứa phần tử khớp điều kiện.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="demo-box" style="margin-top:14px; display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+                <button class="hover-demo-btn" type="button">Di chuột &amp; Nhấn thử (:hover / :active)</button>
+                <input class="focus-demo-input" type="text" placeholder="Nhấn vào đây (:focus)" style="width:210px;">
+                <label style="cursor:pointer;">
+                    <input class="check-demo" type="checkbox"> <span>Tick hoàn thành (:checked)</span>
+                </label>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>2. Phòng thí nghiệm: Thử Pseudo-classes cấu trúc</h2>
+            <div class="playground-controls">
+                <input id="selectorInput" class="selector-input" type="text" value="li:nth-child(odd)" placeholder="Nhập pseudo-class...">
+                <button id="applySelectorBtn" class="btn btn-primary" type="button">Chạy selector</button>
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-selector="li:first-child">li:first-child</button>
+                <button class="preset-btn" type="button" data-selector="li:last-child">li:last-child</button>
+                <button class="preset-btn" type="button" data-selector="li:nth-child(odd)">li:nth-child(odd)</button>
+                <button class="preset-btn" type="button" data-selector="li:nth-child(even)">li:nth-child(even)</button>
+                <button class="preset-btn" type="button" data-selector="li:not(.done)">li:not(.done)</button>
+                <button class="preset-btn" type="button" data-selector=".demo-box:has(.badge)">.demo-box:has(.badge)</button>
+            </div>
+            <div class="playground-grid">
+                <div id="domPreview" class="dom-preview">
+                    <div class="demo-box">
+                        <span class="badge" style="color:#d97706; font-weight:700;">★ Nhiệm vụ Sao Hỏa</span>
+                        <ul class="demo-list">
+                            <li class="done">1. Kiểm tra nhiên liệu (.done)</li>
+                            <li>2. Khởi động động cơ</li>
+                            <li class="done">3. Vào quỹ đạo (.done)</li>
+                            <li>4. Đáp xuống bề mặt đỏ</li>
+                        </ul>
+                    </div>
+                    <div class="demo-box">Khoang hàng dự phòng (không có .badge)</div>
+                </div>
+                <div class="dom-source">
+<pre>&lt;div class="demo-box"&gt;
+  &lt;span class="badge"&gt;★ Nhiệm vụ&lt;/span&gt;
+  &lt;ul&gt;
+    &lt;li class="done"&gt;1. Kiểm tra...&lt;/li&gt;
+    &lt;li&gt;2. Khởi động động cơ&lt;/li&gt;
+    &lt;li class="done"&gt;3. Vào quỹ đạo&lt;/li&gt;
+    &lt;li&gt;4. Đáp xuống bề mặt đỏ&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/div&gt;
+&lt;div class="demo-box"&gt;Khoang hàng...&lt;/div&gt;</pre>
+                </div>
+            </div>
+            <p id="selectorStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 4</h2>
+            <div class="quiz-item" data-answer="b" data-explain="tr:nth-child(even) chọn các hàng số chẵn (2, 4, 6...) để tô màu xen kẽ cho bảng.">
+                <h4>Câu 1: Để tô màu nền xen kẽ cho các hàng chẵn trong bảng (<code>&lt;tr&gt;</code>), ta dùng?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">tr:nth-child(odd)</button>
+                    <button class="quiz-opt" type="button" data-choice="b">tr:nth-child(even)</button>
+                    <button class="quiz-opt" type="button" data-choice="c">tr:last-child</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

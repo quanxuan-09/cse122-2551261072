@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f4f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.khung-dong-ho {
+    background-color: #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.dong-ho {
+    background-color: #000000;
+    border-radius: 12px;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.dong-ho img {
+    height: 64px;
+    width: auto;
+    display: block;
+}
+
+.loi-chao {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 16px 24px;
+    color: #C62828;
+    font-size: 36px;
+    font-family: Georgia, 'Times New Roman', serif;
+}

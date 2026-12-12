@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 * {
     box-sizing: border-box;
@@ -63,3 +64,70 @@ h1 {
     text-align: center;
     margin-top: 25px;
 }
+=======
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 850px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #C2185B;
+    text-align: center;
+    font-size: 26px;
+    margin: 0 0 22px;
+}
+
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+
+.cot-trai img {
+    width: 100%;
+    height: auto;
+}
+
+.nhan-muc {
+    display: inline-block;
+    background-color: #FFC0CB;
+    color: black;
+    font-size: 16px;
+    padding: 4px 10px;
+    margin: 0;
+}
+
+.ds-vuong {
+    list-style-type: square;
+    line-height: 1.9;
+    padding-left: 25px;
+    margin-top: 8px;
+}
+
+.ds-tron {
+    list-style-type: circle;
+    line-height: 1.9;
+    padding-left: 25px;
+    margin-top: 8px;
+}
+
+.ban-quyen {
+    color: #0000EE;
+    text-decoration: underline;
+    text-align: center;
+    margin-top: 25px;
+}
+>>>>>>> 8328d14 (Cap nhat tat ca bai tap lap trinh web)

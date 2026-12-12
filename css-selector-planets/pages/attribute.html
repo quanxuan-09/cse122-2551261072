@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2 · Sao Kim — CSS Attribute Selectors</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="basic.html" class="btn">← Bài 1: Cơ bản</a>
+            <a href="combinators.html" class="btn btn-primary">Bài 3: Tổ hợp →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn active">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-attribute"></span>
+                </div>
+                <div>
+                    <h1>Bài 2 · Sao Kim — Selectors Thuộc Tính</h1>
+                    <p>Chọn phần tử dựa trên thuộc tính HTML (<code>type</code>, <code>href</code>, <code>required</code>, <code>data-*</code>) mà không cần thêm class thủ công.</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="attribute" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Bảng 7 toán tử so khớp thuộc tính</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Ý nghĩa</th>
+                        <th>Ví dụ thực tế</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>[attr]</code></td>
+                        <td>Có thuộc tính <code>attr</code></td>
+                        <td><code>input[required]</code> (đánh dấu ô bắt buộc)</td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr="val"]</code></td>
+                        <td>Giá trị khớp chính xác 100%</td>
+                        <td><code>input[type="email"]</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr^="val"]</code></td>
+                        <td><strong>Bắt đầu</strong> bằng chuỗi <code>val</code></td>
+                        <td><code>a[href^="https"]</code> (liên kết ngoài an toàn)</td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr$="val"]</code></td>
+                        <td><strong>Kết thúc</strong> bằng chuỗi <code>val</code></td>
+                        <td><code>a[href$=".pdf"]</code> (gắn icon PDF)</td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr*="val"]</code></td>
+                        <td><strong>Chứa</strong> chuỗi con <code>val</code> ở bất kỳ vị trí nào</td>
+                        <td><code>[data-type*="gas"]</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr~="val"]</code></td>
+                        <td>Chứa từ <code>val</code> nguyên vẹn (tách bởi dấu cách)</td>
+                        <td><code>[data-tags~="hot"]</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>[attr="val" i]</code></td>
+                        <td>Thêm chữ <code>i</code> để so khớp <strong>không phân biệt hoa/thường</strong></td>
+                        <td><code>a[href$=".pdf" i]</code> (khớp cả <code>.PDF</code> và <code>.pdf</code>)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>2. Phòng thí nghiệm: Thử Attribute Selector</h2>
+            <div class="playground-controls">
+                <input id="selectorInput" class="selector-input" type="text" value="a[href^=&quot;https&quot;]" placeholder="Nhập selector thuộc tính...">
+                <button id="applySelectorBtn" class="btn btn-primary" type="button">Chạy selector</button>
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-selector="[required]">[required]</button>
+                <button class="preset-btn" type="button" data-selector="input[type=&quot;email&quot;]">input[type="email"]</button>
+                <button class="preset-btn" type="button" data-selector="a[href^=&quot;https&quot;]">a[href^="https"]</button>
+                <button class="preset-btn" type="button" data-selector="a[href$=&quot;.pdf&quot;]">a[href$=".pdf"]</button>
+                <button class="preset-btn" type="button" data-selector="[data-type*=&quot;gas&quot;]">[data-type*="gas"]</button>
+            </div>
+            <div class="playground-grid">
+                <div id="domPreview" class="dom-preview">
+                    <div class="demo-box">
+                        <input type="text" placeholder="Tên phi hành gia (required)" required>
+                        <input type="email" placeholder="Email liên hệ (type='email')">
+                    </div>
+                    <div class="demo-box">
+                        <a href="https://nasa.gov" style="display:block;color:#2563eb;">Link ngoài HTTPS</a>
+                        <a href="tailieu/sao-kim.pdf" style="display:block;color:#2563eb;">Tài liệu PDF</a>
+                    </div>
+                    <div class="demo-box" data-type="rocky">Sao Kim (data-type="rocky")</div>
+                    <div class="demo-box" data-type="gas-giant">Sao Mộc (data-type="gas-giant")</div>
+                </div>
+                <div class="dom-source">
+<pre>&lt;input type="text" required&gt;
+&lt;input type="email"&gt;
+
+&lt;a href="https://nasa.gov"&gt;Link ngoài&lt;/a&gt;
+&lt;a href="tailieu/sao-kim.pdf"&gt;Tài liệu PDF&lt;/a&gt;
+
+&lt;div data-type="rocky"&gt;Sao Kim&lt;/div&gt;
+&lt;div data-type="gas-giant"&gt;Sao Mộc&lt;/div&gt;</pre>
+                </div>
+            </div>
+            <p id="selectorStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 2</h2>
+            <div class="quiz-item" data-answer="a" data-explain="Ký hiệu ^= (dấu mũ) giống đầu mũi tên bắt đầu, dùng để kiểm tra tiền tố.">
+                <h4>Câu 1: Toán tử nào kiểm tra giá trị thuộc tính <strong>bắt đầu</strong> bằng <code>"https"</code>?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">[href^="https"]</button>
+                    <button class="quiz-opt" type="button" data-choice="b">[href$="https"]</button>
+                    <button class="quiz-opt" type="button" data-choice="c">[href~="https"]</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

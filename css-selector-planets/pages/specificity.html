@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 6 · Sao Thổ — Độ Ưu Tiên, Kế Thừa &amp; Cascade</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="pseudo-elements.html" class="btn">← Bài 5: Phần tử giả</a>
+            <a href="practice.html" class="btn btn-primary">Bài 7: Thử thách →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn active">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-specificity"></span>
+                </div>
+                <div>
+                    <h1>Bài 6 · Sao Thổ — Độ Ưu Tiên, Kế Thừa &amp; Cascade</h1>
+                    <p>Hiểu quy luật phân xử khi nhiều quy tắc CSS xung đột nhau: <strong>Specificity</strong> (ai nặng ký hơn), <strong>Cascade</strong> (bằng điểm thì viết sau thắng), và <strong>Inheritance</strong> (tính kế thừa từ cha sang con).</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="specificity" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Thứ tự ưu tiên từ cao xuống thấp</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Mức ưu tiên</th>
+                        <th>Loại Selector / Nguồn</th>
+                        <th>Điểm quy đổi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1 (Cao nhất)</td>
+                        <td><code>!important</code></td>
+                        <td>Ghi đè mọi quy tắc thường (chỉ dùng khi thật sự bất đắc dĩ)</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><code>style="..."</code> (Inline CSS)</td>
+                        <td>Thắng mọi selector trong tệp CSS ngoài</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><code>#id</code></td>
+                        <td><code>(1, 0, 0)</code></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><code>.class</code>, <code>[attr]</code>, <code>:hover</code></td>
+                        <td><code>(0, 1, 0)</code></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><code>div</code>, <code>p</code>, <code>::before</code></td>
+                        <td><code>(0, 0, 1)</code></td>
+                    </tr>
+                    <tr>
+                        <td>6 (Thấp nhất)</td>
+                        <td><code>*</code>, combinators (<code>&gt;</code>, <code>+</code>, <code>~</code>), <code>:where()</code></td>
+                        <td><code>(0, 0, 0)</code> — không cộng điểm</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="callout callout-tip">
+                <strong>Quy tắc Cascade &amp; Kế thừa:</strong> Nếu 2 selector có <em>cùng điểm</em> (ví dụ cùng là <code>.btn</code>), quy tắc viết <strong>phía dưới</strong> sẽ thắng. Ngoài ra các thuộc tính chữ (<code>color</code>, <code>font-family</code>) tự động truyền từ cha xuống con, còn <code>border</code>, <code>padding</code>, <code>margin</code> thì không kế thừa.
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>2. Máy tính điểm Specificity trực tiếp</h2>
+            <div class="playground-controls">
+                <input id="specificityInput" class="selector-input" type="text" value="#solar-system .orbit > a.planet:hover" placeholder="Nhập selector bất kỳ để tính điểm...">
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-spec-preset="p">p</button>
+                <button class="preset-btn" type="button" data-spec-preset=".card .title">.card .title</button>
+                <button class="preset-btn" type="button" data-spec-preset="#header nav ul li a:hover">#header nav ul li a:hover</button>
+                <button class="preset-btn" type="button" data-spec-preset="input[type='text']:focus">input[type='text']:focus</button>
+                <button class="preset-btn" type="button" data-spec-preset="p::first-line">p::first-line</button>
+            </div>
+            <p id="specificityResult" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 6</h2>
+            <div class="quiz-item" data-answer="b" data-explain="Khi hai selector có điểm Specificity ngang nhau, quy tắc nằm sau cùng trong mã nguồn (Cascade) sẽ được áp dụng.">
+                <h4>Câu 1: Nếu viết <code>.box { color: red; }</code> rồi ngay bên dưới lại viết <code>.box { color: blue; }</code>, chữ có màu gì?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">Màu đỏ (red)</button>
+                    <button class="quiz-opt" type="button" data-choice="b">Màu xanh (blue)</button>
+                    <button class="quiz-opt" type="button" data-choice="c">Màu tím (trộn cả hai)</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

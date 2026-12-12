@@ -1,0 +1,993 @@
+:root {
+    --bg-page: linear-gradient(180deg, #eff6ff 0%, #eef2ff 45%, #f8fafc 100%);
+    --bg-card: #ffffff;
+    --bg-soft: #f1f5f9;
+    --bg-code: #0f172a;
+    --border-light: #cbd5e1;
+    --border-accent: #93c5fd;
+    --text-main: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --primary-soft: #dbeafe;
+    --success: #16a34a;
+    --success-soft: #dcfce7;
+    --warn: #d97706;
+    --warn-soft: #fef3c7;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --orbit-speed-scale: 1;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg-page);
+    color: var(--text-main);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Shared Top Navbar */
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #dbeafe;
+    box-shadow: 0 2px 12px rgba(37, 99, 235, 0.08);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 800;
+    font-size: 17px;
+}
+
+.brand-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fef08a, #f59e0b 65%, #ea580c);
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.55);
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn {
+    appearance: none;
+    border: 1px solid var(--border-light);
+    background: #ffffff;
+    color: var(--text-main);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.btn:hover {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.btn.active,
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.24);
+}
+
+.btn-primary:hover,
+.btn.active:hover {
+    background: var(--primary-dark);
+    color: #ffffff;
+}
+
+.btn-success {
+    background: var(--success);
+    border-color: var(--success);
+    color: #ffffff;
+}
+
+.btn-success:hover {
+    background: #15803d;
+    color: #ffffff;
+}
+
+/* Main container */
+.page-wrap,
+.space-hero {
+    position: relative;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 18px 56px;
+}
+
+/* Intro / Hero section on Homepage */
+.intro-banner {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 22px;
+    align-items: center;
+    background: linear-gradient(135deg, #ffffff 0%, #eff6ff 65%, #e0e7ff 100%);
+    border: 1px solid #bfdbfe;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.09);
+    margin-bottom: 24px;
+}
+
+.badge-pill {
+    display: inline-block;
+    background: var(--primary-soft);
+    color: var(--primary-dark);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.intro-banner h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+    line-height: 1.25;
+    color: #0f172a;
+}
+
+.intro-banner p {
+    margin: 0 0 16px;
+    color: var(--text-body);
+    font-size: 15px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* CSS Anatomy Card inside intro */
+.anatomy-box {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.anatomy-box h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--primary-dark);
+}
+
+.css-rule-visual {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.tok-sel { color: #fde047; font-weight: 700; }
+.tok-prop { color: #7dd3fc; }
+.tok-val { color: #86efac; }
+
+.anatomy-legend {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    font-size: 12.5px;
+}
+
+.legend-item {
+    background: var(--bg-soft);
+    border-radius: 10px;
+    padding: 8px 10px;
+    color: var(--text-body);
+}
+
+.legend-item strong {
+    display: block;
+    color: var(--text-main);
+}
+
+/* Learning Progress Bar */
+.progress-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    background: #ffffff;
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 14px 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.progress-track {
+    flex: 1;
+    min-width: 200px;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #3b82f6, #16a34a);
+    border-radius: 999px;
+    transition: width 0.35s ease;
+}
+
+/* Quick CSS Overview 3 Cards */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.info-card {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.05);
+}
+
+.info-card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: var(--primary-dark);
+}
+
+.info-card p,
+.info-card li {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--text-body);
+}
+
+.info-card ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+/* Bright Daylight Solar System Stage */
+.solar-section {
+    background: #ffffff;
+    border: 1px solid #bfdbfe;
+    border-radius: 24px;
+    padding: 24px 18px 28px;
+    box-shadow: 0 14px 36px rgba(37, 99, 235, 0.09);
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.solar-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: 960px;
+    margin: 0 auto 14px;
+    text-align: left;
+}
+
+.solar-header h2 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    color: #0f172a;
+}
+
+.solar-header p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.solar-stage {
+    position: relative;
+    width: 820px;
+    height: 820px;
+    max-width: 94vw;
+    margin: 10px auto 12px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 50%, #fef9c3 0%, #e0f2fe 24%, #dbeafe 52%, #e0e7ff 78%, #ede9fe 100%);
+    border: 2px solid #bfdbfe;
+    box-shadow: inset 0 0 50px rgba(59, 130, 246, 0.14), 0 10px 30px rgba(37, 99, 235, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+/* Central Sun = Intro CSS */
+.sun {
+    position: relative;
+    z-index: 10;
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fffbeb 0%, #fde047 32%, #f59e0b 72%, #ea580c 100%);
+    box-shadow:
+        0 0 28px rgba(245, 158, 11, 0.65),
+        0 0 60px rgba(251, 191, 36, 0.38);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #451a03;
+    font-weight: 800;
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform 0.22s ease;
+}
+
+.sun:hover {
+    transform: scale(1.08);
+}
+
+.sun small {
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+/* Orbit Rings */
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1.5px dashed rgba(37, 99, 235, 0.28);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    animation: spin-orbit calc(var(--duration, 20s) / var(--orbit-speed-scale)) linear infinite;
+}
+
+.solar-stage.paused .orbit,
+.solar-stage.paused .planet-label,
+.orbit:hover,
+.orbit:hover .planet-label {
+    animation-play-state: paused;
+}
+
+.orbit:hover {
+    border-color: rgba(37, 99, 235, 0.72);
+}
+
+@keyframes spin-orbit {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes counter-spin {
+    from { transform: translateX(-50%) rotate(0deg); }
+    to { transform: translateX(-50%) rotate(-360deg); }
+}
+
+.planet-link {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+    text-decoration: none;
+    color: var(--text-main);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 8;
+}
+
+.planet-sphere {
+    position: relative;
+    border-radius: 50%;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.planet-link:hover .planet-sphere {
+    transform: scale(1.22);
+    box-shadow: 0 0 22px rgba(37, 99, 235, 0.55);
+}
+
+.planet-label {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background: rgba(255, 255, 255, 0.96);
+    color: #0f172a;
+    border: 1px solid #93c5fd;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    animation: counter-spin calc(var(--duration, 20s) / var(--orbit-speed-scale)) linear infinite;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.planet-link:hover .planet-label {
+    background: #2563eb;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* 7 Orbit Sizes */
+.orbit-1 { width: 195px; height: 195px; --duration: 12s; z-index: 9; }
+.orbit-2 { width: 285px; height: 285px; --duration: 17s; z-index: 8; }
+.orbit-3 { width: 380px; height: 380px; --duration: 23s; z-index: 7; }
+.orbit-4 { width: 480px; height: 480px; --duration: 30s; z-index: 6; }
+.orbit-5 { width: 585px; height: 585px; --duration: 38s; z-index: 5; }
+.orbit-6 { width: 690px; height: 690px; --duration: 46s; z-index: 4; }
+.orbit-7 { width: 790px; height: 790px; --duration: 56s; z-index: 3; }
+
+/* Planet Colors */
+.p-intro {
+    width: 44px;
+    height: 44px;
+    background: radial-gradient(circle at 35% 35%, #fffbeb, #fde047 40%, #f59e0b);
+    box-shadow: 0 0 14px rgba(245, 158, 11, 0.65);
+}
+
+.p-basic {
+    width: 32px;
+    height: 32px;
+    background: radial-gradient(circle at 30% 30%, #f1f5f9, #94a3b8 55%, #475569);
+    box-shadow: 0 4px 12px rgba(71, 85, 105, 0.45);
+}
+
+.p-attribute {
+    width: 38px;
+    height: 38px;
+    background: radial-gradient(circle at 30% 30%, #fef08a, #f59e0b 55%, #b45309);
+    box-shadow: 0 4px 14px rgba(217, 119, 6, 0.45);
+}
+
+.p-combinators {
+    width: 42px;
+    height: 42px;
+    background: radial-gradient(circle at 32% 30%, #bae6fd, #2563eb 55%, #059669 88%);
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.48);
+}
+
+.p-pseudo-classes {
+    width: 38px;
+    height: 38px;
+    background: radial-gradient(circle at 30% 30%, #fecaca, #ef4444 58%, #991b1b);
+    box-shadow: 0 4px 14px rgba(220, 38, 38, 0.45);
+}
+
+.p-pseudo-elements {
+    width: 46px;
+    height: 46px;
+    background: radial-gradient(circle at 30% 30%, #f3e8ff, #9333ea 58%, #581c87);
+    box-shadow: 0 4px 16px rgba(147, 51, 234, 0.45);
+}
+
+.p-specificity {
+    width: 42px;
+    height: 42px;
+    background: radial-gradient(circle at 30% 30%, #fef3c7, #d97706 60%, #78350f);
+    box-shadow: 0 4px 14px rgba(180, 83, 9, 0.45);
+}
+
+.p-specificity::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 72px;
+    height: 20px;
+    border: 4px solid rgba(217, 119, 6, 0.55);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) rotate(-18deg);
+    pointer-events: none;
+}
+
+.p-practice {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle at 30% 30%, #ccfbf1, #06b6d4 58%, #0e7490);
+    box-shadow: 0 4px 16px rgba(6, 182, 212, 0.5);
+}
+
+/* Roadmap Planet Cards */
+.section-title {
+    margin: 0 0 14px;
+    font-size: 21px;
+    color: #0f172a;
+}
+
+.planet-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+    text-align: left;
+}
+
+.planet-card {
+    position: relative;
+    display: block;
+    text-decoration: none;
+    color: var(--text-main);
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.planet-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.12);
+}
+
+.planet-card.completed {
+    border-color: #86efac;
+    background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+}
+
+.done-badge {
+    display: none;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: var(--success-soft);
+    color: var(--success);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+}
+
+.planet-card.completed .done-badge {
+    display: inline-block;
+}
+
+.planet-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.planet-card-head .planet-sphere {
+    flex-shrink: 0;
+    transform: scale(0.75);
+}
+
+.planet-card h3 {
+    margin: 0;
+    font-size: 15.5px;
+    padding-right: 54px;
+}
+
+.planet-card p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.code-chip {
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    padding: 2px 8px;
+    border-radius: 6px;
+}
+
+/* Lesson Subpages */
+.planet-nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.hero-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+    border: 1px solid #bfdbfe;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.08);
+}
+
+.hero-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+    flex: 1;
+}
+
+.hero-planet-visual {
+    width: 88px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-planet-visual .planet-sphere {
+    transform: scale(1.65);
+}
+
+.hero-panel h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.hero-panel p {
+    margin: 0;
+    color: var(--text-body);
+    max-width: 680px;
+}
+
+.panel {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.panel h2 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    color: #1e40af;
+}
+
+.panel p {
+    color: var(--text-body);
+}
+
+.callout {
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 14px;
+    font-size: 13.5px;
+}
+
+.callout-tip {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    color: #1e3a8a;
+}
+
+.callout-warn {
+    background: var(--warn-soft);
+    border-left: 4px solid var(--warn);
+    color: #78350f;
+}
+
+/* Tables */
+.selector-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.selector-table th,
+.selector-table td {
+    text-align: left;
+    padding: 11px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+}
+
+.selector-table th {
+    background: #f8fafc;
+    color: #1e40af;
+    font-size: 13px;
+}
+
+.selector-table code,
+.panel p code {
+    font-family: Consolas, monospace;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.code-block {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-x: auto;
+    margin: 10px 0 0;
+}
+
+/* Live Playground */
+.playground-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.selector-input {
+    flex: 1;
+    min-width: 220px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1.5px solid #93c5fd;
+    background: #f8fafc;
+    color: #0f172a;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.selector-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.preset-btn {
+    border: 1px solid #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 5px 11px;
+    border-radius: 8px;
+    font-family: Consolas, monospace;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.preset-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.playground-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.dom-preview {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.dom-source {
+    background: #0f172a;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.dom-source pre {
+    margin: 0;
+    font-family: Consolas, monospace;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #e2e8f0;
+    white-space: pre-wrap;
+}
+
+.dom-preview * {
+    transition: outline 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.demo-box {
+    padding: 10px 12px;
+    background: #ffffff;
+    border: 1px dashed #94a3b8;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.demo-list {
+    margin: 8px 0;
+    padding-left: 20px;
+}
+
+.demo-list li,
+.demo-box p,
+.demo-box span,
+.demo-box a,
+.demo-box input {
+    margin: 4px 0;
+}
+
+.demo-box input {
+    display: block;
+    width: 100%;
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #0f172a;
+}
+
+.matched-target {
+    outline: 2.5px solid #eab308 !important;
+    background-color: #fef9c3 !important;
+    box-shadow: 0 0 0 4px rgba(250, 204, 21, 0.25);
+}
+
+.status-msg {
+    margin: 10px 0 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--primary-dark);
+}
+
+.status-msg.error {
+    color: var(--danger);
+}
+
+/* Interactive Quiz Blocks */
+.quiz-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+}
+
+.quiz-item h4 {
+    margin: 0 0 10px;
+    font-size: 14.5px;
+    color: #0f172a;
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 8px;
+}
+
+.quiz-opt {
+    text-align: left;
+    padding: 8px 12px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 13px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.quiz-opt:hover {
+    border-color: var(--primary);
+    background: #eff6ff;
+}
+
+.quiz-opt.correct {
+    background: var(--success-soft);
+    border-color: var(--success);
+    color: #14532d;
+    font-weight: 700;
+}
+
+.quiz-opt.wrong {
+    background: var(--danger-soft);
+    border-color: var(--danger);
+    color: #7f1d1d;
+}
+
+.quiz-feedback {
+    margin: 8px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Interactive Challenge Level Cards */
+.challenge-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.target-goal {
+    outline: 2px dotted #2563eb;
+    background: #eff6ff;
+}
+
+@media (max-width: 860px) {
+    .intro-banner {
+        grid-template-columns: 1fr;
+    }
+    .solar-stage {
+        width: 340px;
+        height: 340px;
+    }
+    .sun { width: 58px; height: 58px; font-size: 10px; }
+    .orbit-1 { width: 95px; height: 95px; }
+    .orbit-2 { width: 132px; height: 132px; }
+    .orbit-3 { width: 170px; height: 170px; }
+    .orbit-4 { width: 210px; height: 210px; }
+    .orbit-5 { width: 250px; height: 250px; }
+    .orbit-6 { width: 292px; height: 292px; }
+    .orbit-7 { width: 332px; height: 332px; }
+    .planet-sphere { transform: scale(0.58); }
+    .planet-label { font-size: 9.5px; padding: 2px 6px; }
+    .playground-grid,
+    .anatomy-legend {
+        grid-template-columns: 1fr;
+    }
+}

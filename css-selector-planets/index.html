@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học CSS &amp; CSS Selectors — Vũ Trụ Hành Tinh Tương Tác</title>
+    <link rel="stylesheet" href="css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>Học CSS · Vũ Trụ Hành Tinh</span>
+        </a>
+        <div class="controls">
+            <a href="pages/intro-css.html" class="btn">Bài 0: CSS là gì?</a>
+            <a href="#he-mat-troi" class="btn">Bản đồ hành tinh</a>
+            <a href="pages/practice.html" class="btn btn-primary">Thử thách thực hành</a>
+        </div>
+    </header>
+
+    <main class="space-hero">
+        <!-- Mở đầu: Giới thiệu về CSS -->
+        <section class="intro-banner">
+            <div>
+                <span class="badge-pill">BẮT ĐẦU TỪ ĐÂY · NHẬP MÔN CSS</span>
+                <h1>CSS là gì? Vì sao cần học CSS Selectors?</h1>
+                <p>
+                    Nếu <strong>HTML</strong> là bộ khung xương tạo nên tiêu đề, đoạn văn và hình ảnh của trang web,
+                    thì <strong>CSS (Cascading Style Sheets)</strong> chính là nghệ thuật trang trí màu sắc, bố cục và chuyển động.
+                    Để CSS biết cần tô đẹp thẻ HTML nào, bạn phải dùng <strong>CSS Selector</strong>.
+                </p>
+                <div class="hero-actions">
+                    <a href="pages/intro-css.html" class="btn btn-primary">Bắt đầu học: Bài 0 — Giới thiệu CSS →</a>
+                    <a href="#he-mat-troi" class="btn">Khám phá 7 hành tinh Selector</a>
+                </div>
+            </div>
+
+            <div class="anatomy-box">
+                <h3>Giải phẫu một quy tắc CSS (CSS Rule)</h3>
+                <div class="css-rule-visual">
+                    <span class="tok-sel">.hanh-tinh</span> {<br>
+                    &nbsp;&nbsp;<span class="tok-prop">background-color</span>: <span class="tok-val">#2563eb</span>;<br>
+                    &nbsp;&nbsp;<span class="tok-prop">border-radius</span>: <span class="tok-val">50%</span>;<br>
+                    }
+                </div>
+                <div class="anatomy-legend">
+                    <div class="legend-item">
+                        <strong>1. Selector</strong>
+                        Chọn phần tử nào sẽ được tô kiểu.
+                    </div>
+                    <div class="legend-item">
+                        <strong>2. Property</strong>
+                        Thuộc tính muốn chỉnh (màu, cỡ chữ...).
+                    </div>
+                    <div class="legend-item">
+                        <strong>3. Value</strong>
+                        Giá trị cụ thể áp dụng cho thuộc tính.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Thanh tiến độ học tập -->
+        <section class="progress-strip" aria-label="Tiến độ học tập">
+            <strong id="progressLabel">Tiến độ học tập: 0/8 bài (0%)</strong>
+            <div class="progress-track">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <a href="pages/intro-css.html" class="btn">Tiếp tục học →</a>
+        </section>
+
+        <!-- 3 khái niệm mở đầu nhanh về CSS -->
+        <section class="overview-grid">
+            <article class="info-card">
+                <h3>1. Vai trò của CSS</h3>
+                <p>Tách riêng nội dung (HTML) và giao diện (CSS), giúp một trang web dễ bảo trì, đổi màu nhanh chóng và hiển thị đẹp trên cả điện thoại lẫn máy tính.</p>
+            </article>
+            <article class="info-card">
+                <h3>2. 3 cách gắn CSS vào HTML</h3>
+                <ul>
+                    <li><strong>Inline:</strong> viết thẳng trong thuộc tính <code>style="..."</code></li>
+                    <li><strong>Internal:</strong> đặt trong thẻ <code>&lt;style&gt;</code> ở <code>&lt;head&gt;</code></li>
+                    <li><strong>External:</strong> tách ra tệp <code>.css</code> và nạp bằng <code>&lt;link&gt;</code> (khuyên dùng)</li>
+                </ul>
+            </article>
+            <article class="info-card">
+                <h3>3. Tại sao chọn đúng Selector rất quan trọng?</h3>
+                <p>Selector chuẩn giúp bạn nhắm trúng phần tử mà không cần đặt quá nhiều class dư thừa, code gọn nhẹ và tránh xung đột độ ưu tiên.</p>
+            </article>
+        </section>
+
+        <!-- Bản đồ Hệ Mặt Trời sáng & tương tác -->
+        <section id="he-mat-troi" class="solar-section">
+            <div class="solar-header">
+                <div>
+                    <h2>Bản đồ Hệ Mặt Trời CSS Selectors</h2>
+                    <p>Di chuột vào một hành tinh để quỹ đạo dừng lại, sau đó nhấn vào hành tinh (hoặc Mặt Trời) để mở bài học chi tiết.</p>
+                </div>
+                <div class="controls">
+                    <button id="toggleOrbits" class="btn" type="button">⏸ Tạm dừng quỹ đạo</button>
+                    <button class="btn" type="button" data-speed="0.5">0.5x</button>
+                    <button class="btn active" type="button" data-speed="1">1x</button>
+                    <button class="btn" type="button" data-speed="2">2x</button>
+                </div>
+            </div>
+
+            <div id="solarStage" class="solar-stage" aria-label="Hệ Mặt Trời học CSS">
+                <a href="pages/intro-css.html" class="sun" title="Mặt Trời — Bài 0: Giới thiệu về CSS">
+                    <span>BÀI 0</span>
+                    <small>CSS LÀ GÌ?</small>
+                </a>
+
+                <div class="orbit orbit-1">
+                    <a href="pages/basic.html" class="planet-link" title="Sao Thủy — Selectors Cơ Bản">
+                        <span class="planet-sphere p-basic"></span>
+                        <span class="planet-label">1. Cơ bản (*, ., #)</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-2">
+                    <a href="pages/attribute.html" class="planet-link" title="Sao Kim — Thuộc Tính">
+                        <span class="planet-sphere p-attribute"></span>
+                        <span class="planet-label">2. Thuộc tính ([attr])</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-3">
+                    <a href="pages/combinators.html" class="planet-link" title="Trái Đất — Tổ Hợp">
+                        <span class="planet-sphere p-combinators"></span>
+                        <span class="planet-label">3. Tổ hợp (&gt;, +, ~)</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-4">
+                    <a href="pages/pseudo-classes.html" class="planet-link" title="Sao Hỏa — Lớp Giả">
+                        <span class="planet-sphere p-pseudo-classes"></span>
+                        <span class="planet-label">4. Lớp giả (:hover, :nth)</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-5">
+                    <a href="pages/pseudo-elements.html" class="planet-link" title="Sao Mộc — Phần Tử Giả">
+                        <span class="planet-sphere p-pseudo-elements"></span>
+                        <span class="planet-label">5. Phần tử giả (::before)</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-6">
+                    <a href="pages/specificity.html" class="planet-link" title="Sao Thổ — Độ Ưu Tiên">
+                        <span class="planet-sphere p-specificity"></span>
+                        <span class="planet-label">6. Độ ưu tiên &amp; Cascade</span>
+                    </a>
+                </div>
+
+                <div class="orbit orbit-7">
+                    <a href="pages/practice.html" class="planet-link" title="Sao Thiên Vương — Thử thách thực hành">
+                        <span class="planet-sphere p-practice"></span>
+                        <span class="planet-label">7. Thực hành &amp; Thi đấu</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lộ trình học theo thẻ -->
+        <h2 class="section-title">Lộ trình học 8 chặng từ cơ bản đến thực chiến</h2>
+        <section id="danh-sach" class="planet-cards">
+            <a href="pages/intro-css.html" class="planet-card" data-lesson-card="intro">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-intro"></span>
+                    <h3>Bài 0 · Giới thiệu về CSS</h3>
+                </div>
+                <p>Khái niệm CSS, 3 cách nhúng CSS vào HTML, cấu trúc quy tắc CSS và phòng thử đổi màu trực tiếp.</p>
+                <div class="tag-row">
+                    <span class="code-chip">&lt;link&gt;</span>
+                    <span class="code-chip">&lt;style&gt;</span>
+                    <span class="code-chip">property: value</span>
+                </div>
+            </a>
+
+            <a href="pages/basic.html" class="planet-card" data-lesson-card="basic">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-basic"></span>
+                    <h3>Bài 1 · Selectors Cơ Bản</h3>
+                </div>
+                <p>Chọn theo tên thẻ, class, id, bộ chọn toàn cục, gom nhóm và quy tắc đặt tên chuẩn.</p>
+                <div class="tag-row">
+                    <span class="code-chip">*</span>
+                    <span class="code-chip">.class</span>
+                    <span class="code-chip">#id</span>
+                    <span class="code-chip">A, B</span>
+                </div>
+            </a>
+
+            <a href="pages/attribute.html" class="planet-card" data-lesson-card="attribute">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-attribute"></span>
+                    <h3>Bài 2 · Selectors Thuộc Tính</h3>
+                </div>
+                <p>Lọc thẻ theo thuộc tính HTML và khớp tiền tố, hậu tố, chuỗi con hoặc không phân biệt hoa thường.</p>
+                <div class="tag-row">
+                    <span class="code-chip">[type="email"]</span>
+                    <span class="code-chip">^=</span>
+                    <span class="code-chip">$=</span>
+                    <span class="code-chip">*=</span>
+                </div>
+            </a>
+
+            <a href="pages/combinators.html" class="planet-card" data-lesson-card="combinators">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-combinators"></span>
+                    <h3>Bài 3 · Bộ Chọn Tổ Hợp</h3>
+                </div>
+                <p>Phân biệt chính xác hậu duệ, con trực tiếp, anh em kề và anh em chung cấp trong cây DOM.</p>
+                <div class="tag-row">
+                    <span class="code-chip">A B</span>
+                    <span class="code-chip">A &gt; B</span>
+                    <span class="code-chip">A + B</span>
+                    <span class="code-chip">A ~ B</span>
+                </div>
+            </a>
+
+            <a href="pages/pseudo-classes.html" class="planet-card" data-lesson-card="pseudo-classes">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-pseudo-classes"></span>
+                    <h3>Bài 4 · Lớp Giả (Pseudo-classes)</h3>
+                </div>
+                <p>Xử lý trạng thái hover/focus/checked và lọc phần tử theo vị trí, phủ định và điều kiện cha.</p>
+                <div class="tag-row">
+                    <span class="code-chip">:hover</span>
+                    <span class="code-chip">:nth-child()</span>
+                    <span class="code-chip">:not()</span>
+                    <span class="code-chip">:has()</span>
+                </div>
+            </a>
+
+            <a href="pages/pseudo-elements.html" class="planet-card" data-lesson-card="pseudo-elements">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-pseudo-elements"></span>
+                    <h3>Bài 5 · Phần Tử Giả</h3>
+                </div>
+                <p>Chèn nội dung ảo, tạo Drop Cap, đổi màu placeholder, bôi đen văn bản và dấu đầu dòng.</p>
+                <div class="tag-row">
+                    <span class="code-chip">::before</span>
+                    <span class="code-chip">::after</span>
+                    <span class="code-chip">::first-letter</span>
+                </div>
+            </a>
+
+            <a href="pages/specificity.html" class="planet-card" data-lesson-card="specificity">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-specificity"></span>
+                    <h3>Bài 6 · Độ Ưu Tiên &amp; Cascade</h3>
+                </div>
+                <p>Hiểu cơ chế xếp tầng Cascade, kế thừa, cách tính điểm Specificity và bài tập so sánh quy tắc.</p>
+                <div class="tag-row">
+                    <span class="code-chip">(1,0,0)</span>
+                    <span class="code-chip">Cascade</span>
+                    <span class="code-chip">!important</span>
+                </div>
+            </a>
+
+            <a href="pages/practice.html" class="planet-card" data-lesson-card="practice">
+                <span class="done-badge">✓ Hoàn thành</span>
+                <div class="planet-card-head">
+                    <span class="planet-sphere p-practice"></span>
+                    <h3>Bài 7 · Thử Thách Tổng Hợp</h3>
+                </div>
+                <p>6 màn thực hành viết Selector vượt ải như game + bộ trắc nghiệm ôn tập tổng hợp có chấm điểm.</p>
+                <div class="tag-row">
+                    <span class="code-chip">6 Màn chơi</span>
+                    <span class="code-chip">Trắc nghiệm</span>
+                </div>
+            </a>
+        </section>
+    </main>
+
+    <script src="js/playground.js"></script>
+</body>
+</html>

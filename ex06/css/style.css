@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 body {
     background-color: #FAF3E0;
@@ -64,3 +65,71 @@ tbody tr:nth-child(odd) {
 tbody tr:nth-child(even) {
     background-color: #FDF8EF;
 }
+=======
+
+body {
+    background-color: #FAF3E0;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #E65100;
+    text-align: center;
+    font-size: 26px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hinh-anh img {
+    width: 200px;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead th {
+    background-color: #E65100;
+    color: #FFFFFF;
+    padding: 9px 12px;
+    font-weight: bold;
+}
+
+th:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+thead th:nth-child(2) {
+    text-align: left;
+}
+
+tbody td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #E0D6C2;
+}
+
+tbody td:first-child {
+    text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
+>>>>>>> 8328d14 (Cap nhat tat ca bai tap lap trinh web)

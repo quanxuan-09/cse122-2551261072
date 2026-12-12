@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 3 · Trái Đất — CSS Combinators</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="attribute.html" class="btn">← Bài 2: Thuộc tính</a>
+            <a href="pseudo-classes.html" class="btn btn-primary">Bài 4: Lớp giả →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn active">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-combinators"></span>
+                </div>
+                <div>
+                    <h1>Bài 3 · Trái Đất — Bộ Chọn Tổ Hợp (Combinators)</h1>
+                    <p>Chọn phần tử dựa trên mối quan hệ gia phả trong cây HTML: cha–con trực tiếp, con cháu nhiều đời, hay các anh em đứng cạnh nhau.</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="combinators" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Phân biệt 4 loại Combinators</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Ký hiệu</th>
+                        <th>Tên gọi</th>
+                        <th>Cách hoạt động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>A B</code></td>
+                        <td>Descendant (Hậu duệ)</td>
+                        <td>Chọn mọi <code>B</code> nằm trong <code>A</code> (dù lồng 1 cấp hay 5 cấp).</td>
+                    </tr>
+                    <tr>
+                        <td><code>A &gt; B</code></td>
+                        <td>Child (Con trực tiếp)</td>
+                        <td>Chỉ chọn <code>B</code> là con ruột cấp 1 của <code>A</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>A + B</code></td>
+                        <td>Adjacent Sibling (Anh em kề)</td>
+                        <td>Chọn duy nhất <code>B</code> đứng <strong>ngay liền sau</strong> <code>A</code> và cùng cha.</td>
+                    </tr>
+                    <tr>
+                        <td><code>A ~ B</code></td>
+                        <td>General Sibling (Anh em chung)</td>
+                        <td>Chọn <strong>tất cả</strong> <code>B</code> đứng phía sau <code>A</code> và cùng cha.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="callout callout-tip">
+                <strong>Mẹo nhớ nhanh:</strong> Dấu cách đi sâu hết mọi cấp; dấu <code>&gt;</code> chỉ đi xuống 1 bậc; dấu <code>+</code> chỉ lấy 1 anh em ngay sau; dấu <code>~</code> lấy hết mọi anh em phía sau.
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>2. Phòng thí nghiệm: So sánh trực tiếp</h2>
+            <div class="playground-controls">
+                <input id="selectorInput" class="selector-input" type="text" value=".galaxy > p" placeholder="Nhập combinator selector...">
+                <button id="applySelectorBtn" class="btn btn-primary" type="button">Chạy selector</button>
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-selector=".galaxy p">.galaxy p</button>
+                <button class="preset-btn" type="button" data-selector=".galaxy > p">.galaxy &gt; p</button>
+                <button class="preset-btn" type="button" data-selector="h4 + p">h4 + p</button>
+                <button class="preset-btn" type="button" data-selector="h4 ~ p">h4 ~ p</button>
+            </div>
+            <div class="playground-grid">
+                <div id="domPreview" class="dom-preview">
+                    <div class="demo-box galaxy">
+                        <h4>Trái Đất (h4)</h4>
+                        <p>Mặt Trăng — con trực tiếp &amp; liền sau h4</p>
+                        <p>Vệ tinh nhân tạo — con trực tiếp, đứng sau</p>
+                        <div class="demo-box">
+                            <p>Trạm ISS — nằm lồng sâu hơn 1 cấp (cháu)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="dom-source">
+<pre>&lt;div class="galaxy"&gt;
+  &lt;h4&gt;Trái Đất&lt;/h4&gt;
+  &lt;p&gt;Mặt Trăng (con trực tiếp)&lt;/p&gt;
+  &lt;p&gt;Vệ tinh (con trực tiếp)&lt;/p&gt;
+  &lt;div&gt;
+    &lt;p&gt;Trạm ISS (cháu bên trong)&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                </div>
+            </div>
+            <p id="selectorStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 3</h2>
+            <div class="quiz-item" data-answer="c" data-explain="h2 + p chỉ chọn thẻ &lt;p&gt; đứng ngay sau &lt;h2&gt; và cùng chung cha.">
+                <h4>Câu 1: Để chỉ tạo khoảng cách cho đoạn văn đầu tiên đứng ngay sau thẻ <code>&lt;h2&gt;</code>, dùng selector nào?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">h2 &gt; p</button>
+                    <button class="quiz-opt" type="button" data-choice="b">h2 ~ p</button>
+                    <button class="quiz-opt" type="button" data-choice="c">h2 + p</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 5 · Sao Mộc — CSS Pseudo-elements</title>
+    <link rel="stylesheet" href="../css/space.css">
+    <style>
+        .pe-quote::before { content: "❝ "; color: #d97706; font-size: 18px; }
+        .pe-quote::after { content: " ❞"; color: #d97706; font-size: 18px; }
+        .pe-dropcap::first-letter { font-size: 26px; font-weight: bold; color: #7e22ce; }
+        .pe-input::placeholder { color: #2563eb; font-style: italic; }
+        .pe-list li::marker { color: #9333ea; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="pseudo-classes.html" class="btn">← Bài 4: Lớp giả</a>
+            <a href="specificity.html" class="btn btn-primary">Bài 6: Độ ưu tiên →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn active">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-pseudo-elements"></span>
+                </div>
+                <div>
+                    <h1>Bài 5 · Sao Mộc — Phần Tử Giả (Pseudo-elements)</h1>
+                    <p>Bắt đầu bằng <strong>2 dấu hai chấm <code>::</code></strong>. Phần tử giả cho phép trang trí một phần cụ thể của văn bản hoặc tự tạo thêm nội dung ảo bằng CSS mà không làm rối mã HTML.</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="pseudo-elements" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Bảng các Pseudo-elements thông dụng</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Chức năng &amp; Ghi chú</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>::before</code> / <code>::after</code></td>
+                        <td>Chèn nội dung trước hoặc sau phần tử thật. <strong>Luôn phải có</strong> <code>content: ""</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>::first-letter</code></td>
+                        <td>Phóng to, đổi màu chữ cái đầu đoạn văn (tạo kiểu Drop Cap như tạp chí).</td>
+                    </tr>
+                    <tr>
+                        <td><code>::first-line</code></td>
+                        <td>Tạo kiểu riêng cho dòng đầu tiên của đoạn văn (tự co giãn theo độ rộng màn hình).</td>
+                    </tr>
+                    <tr>
+                        <td><code>::placeholder</code></td>
+                        <td>Đổi màu và kiểu chữ gợi ý bên trong ô nhập liệu <code>&lt;input&gt;</code>.</td>
+                    </tr>
+                    <tr>
+                        <td><code>::selection</code></td>
+                        <td>Đổi màu nền/chữ khi người dùng quét chuột chọn đoạn văn bản.</td>
+                    </tr>
+                    <tr>
+                        <td><code>::marker</code></td>
+                        <td>Đổi màu hoặc biểu tượng dấu chấm đầu dòng của thẻ <code>&lt;li&gt;</code>.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>2. Minh họa trực tiếp &amp; Kiểm tra phần tử gốc</h2>
+            <div class="playground-controls">
+                <input id="selectorInput" class="selector-input" type="text" value=".pe-quote::before" placeholder="Nhập pseudo-element...">
+                <button id="applySelectorBtn" class="btn btn-primary" type="button">Định vị phần tử gốc</button>
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-selector=".pe-quote::before">.pe-quote::before</button>
+                <button class="preset-btn" type="button" data-selector=".pe-dropcap::first-letter">.pe-dropcap::first-letter</button>
+                <button class="preset-btn" type="button" data-selector=".pe-input::placeholder">.pe-input::placeholder</button>
+                <button class="preset-btn" type="button" data-selector=".pe-list li::marker">.pe-list li::marker</button>
+            </div>
+            <div class="playground-grid">
+                <div id="domPreview" class="dom-preview">
+                    <div class="demo-box">
+                        <p class="pe-quote">Sao Mộc là hành tinh lớn nhất Hệ Mặt Trời</p>
+                    </div>
+                    <div class="demo-box">
+                        <p class="pe-dropcap">Chữ cái đầu tiên được phóng lớn bằng ::first-letter.</p>
+                    </div>
+                    <div class="demo-box">
+                        <input class="pe-input" type="text" placeholder="Gợi ý chữ nghiêng màu xanh (::placeholder)">
+                        <ul class="demo-list pe-list">
+                            <li>Dấu chấm tím tạo bằng ::marker</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dom-source">
+<pre>.pe-quote::before { content: "❝ "; }
+.pe-quote::after  { content: " ❞"; }
+.pe-dropcap::first-letter {
+  font-size: 26px;
+  color: #7e22ce;
+}
+.pe-input::placeholder {
+  color: #2563eb;
+  font-style: italic;
+}
+.pe-list li::marker { color: #9333ea; }</pre>
+                </div>
+            </div>
+            <p id="selectorStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 5</h2>
+            <div class="quiz-item" data-answer="b" data-explain="Theo chuẩn CSS3, lớp giả (pseudo-class) dùng 1 dấu : còn phần tử giả (pseudo-element) dùng 2 dấu ::.">
+                <h4>Câu 1: Điểm khác biệt cú pháp giữa Pseudo-class và Pseudo-element theo chuẩn CSS hiện đại là gì?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">Pseudo-element dùng dấu chấm (.)</button>
+                    <button class="quiz-opt" type="button" data-choice="b">Pseudo-class dùng 1 dấu (:), Pseudo-element dùng 2 dấu (::)</button>
+                    <button class="quiz-opt" type="button" data-choice="c">Cả hai đều bắt buộc dùng dấu #</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

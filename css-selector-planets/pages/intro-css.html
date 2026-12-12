@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 0 · Giới thiệu về CSS</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="basic.html" class="btn btn-primary">Bài tiếp theo: Cơ bản →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn active">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-intro"></span>
+                </div>
+                <div>
+                    <h1>Bài 0 · Giới thiệu về CSS (Cascading Style Sheets)</h1>
+                    <p>Trước khi chinh phục 7 hành tinh Selector, bạn cần nắm vững CSS là gì, cách CSS phối hợp với HTML và 3 cách gắn CSS vào một trang web.</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="intro" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. CSS là gì và tại sao phải tách khỏi HTML?</h2>
+            <p>
+                <strong>HTML</strong> dùng để xây dựng cấu trúc và ý nghĩa nội dung (tiêu đề <code>&lt;h1&gt;</code>, đoạn văn <code>&lt;p&gt;</code>, hình ảnh <code>&lt;img&gt;</code>).
+                <strong>CSS (Cascading Style Sheets)</strong> dùng để quy định cách hiển thị phần nội dung đó: màu chữ, màu nền, kích thước, khoảng cách, bố cục Grid/Flexbox và hiệu ứng chuyển động.
+            </p>
+            <div class="callout callout-tip">
+                <strong>Lợi ích lớn nhất:</strong> Một tệp <code>style.css</code> duy nhất có thể điều khiển giao diện cho hàng chục trang <code>.html</code> cùng lúc. Khi muốn đổi màu chủ đạo toàn website, bạn chỉ cần sửa 1 dòng trong tệp CSS!
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>2. 3 cách gắn CSS vào HTML</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Cách dùng</th>
+                        <th>Vị trí đặt mã</th>
+                        <th>Ưu / Nhược điểm &amp; Ví dụ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. External CSS</strong><br>(Khuyên dùng)</td>
+                        <td>Tệp <code>.css</code> riêng, nạp trong <code>&lt;head&gt;</code></td>
+                        <td>
+                            Tách biệt rõ ràng HTML &amp; CSS, dùng chung nhiều trang.<br>
+                            <code>&lt;link rel="stylesheet" href="css/style.css"&gt;</code>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Internal CSS</strong></td>
+                        <td>Bên trong thẻ <code>&lt;style&gt;</code> ở <code>&lt;head&gt;</code></td>
+                        <td>
+                            Tiện thử nghiệm nhanh trên 1 trang đơn lẻ, không chia sẻ sang trang khác được.<br>
+                            <code>&lt;style&gt; p { color: blue; } &lt;/style&gt;</code>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Inline CSS</strong></td>
+                        <td>Thuộc tính <code>style="..."</code> trên từng thẻ</td>
+                        <td>
+                            Độ ưu tiên rất cao nhưng khó bảo trì nếu lặp lại nhiều nơi.<br>
+                            <code>&lt;p style="color: red;"&gt;Chữ đỏ&lt;/p&gt;</code>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>3. Thử nghiệm trực tiếp: Selector + Thuộc tính + Giá trị</h2>
+            <p>Hãy thay đổi các giá trị bên dưới để thấy một quy tắc CSS làm biến đổi phần tử HTML như thế nào:</p>
+            <div class="playground-controls">
+                <label class="btn">
+                    Màu nền:
+                    <select id="introColor">
+                        <option value="#dbeafe">Xanh trời nhạt (#dbeafe)</option>
+                        <option value="#fef3c7">Vàng nắng (#fef3c7)</option>
+                        <option value="#dcfce7">Xanh lá dịu (#dcfce7)</option>
+                        <option value="#fae8ff">Tím pastel (#fae8ff)</option>
+                    </select>
+                </label>
+                <label class="btn">
+                    Bo góc:
+                    <input id="introRadius" type="range" min="0" max="32" value="14">
+                </label>
+                <label class="btn">
+                    Lề trong (padding):
+                    <input id="introPadding" type="range" min="8" max="36" value="18">
+                </label>
+            </div>
+            <div class="playground-grid">
+                <div class="dom-preview">
+                    <div id="cssLiveCard" class="demo-box" style="border: 2px solid #2563eb;">
+                        <strong>.the-hanh-tinh</strong>
+                        <p style="margin:6px 0 0;">Tôi là phần tử HTML đang được trang trí trực tiếp bởi quy tắc CSS bên phải!</p>
+                    </div>
+                </div>
+                <div class="dom-source">
+                    <pre id="introCssCode"></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>4. Kiểm tra nhanh kiến thức Bài 0</h2>
+            <div class="quiz-item" data-answer="c" data-explain="External CSS dùng thẻ &lt;link rel='stylesheet' href='...'&gt; giúp tách code sạch sẽ và tái sử dụng cho nhiều trang.">
+                <h4>Câu 1: Cách nào được khuyên dùng nhất khi xây dựng dự án web nhiều trang?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">A. Inline CSS (style="...")</button>
+                    <button class="quiz-opt" type="button" data-choice="b">B. Chỉ dùng thuộc tính HTML cũ như bgcolor</button>
+                    <button class="quiz-opt" type="button" data-choice="c">C. External CSS qua thẻ &lt;link&gt;</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+
+            <div class="quiz-item" data-answer="b" data-explain="Trong p { color: navy; }, chữ 'p' là Selector, 'color' là Property, còn 'navy' là Value.">
+                <h4>Câu 2: Trong quy tắc <code>p { color: navy; }</code>, phần nào đóng vai trò là Selector?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">A. color</button>
+                    <button class="quiz-opt" type="button" data-choice="b">B. p</button>
+                    <button class="quiz-opt" type="button" data-choice="c">C. navy</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

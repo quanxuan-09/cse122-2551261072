@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 1 · Sao Thủy — CSS Selectors Cơ Bản</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="intro-css.html" class="btn">← Bài 0: CSS là gì?</a>
+            <a href="attribute.html" class="btn btn-primary">Bài 2: Thuộc tính →</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn active">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-basic"></span>
+                </div>
+                <div>
+                    <h1>Bài 1 · Sao Thủy — Selectors Cơ Bản</h1>
+                    <p>Nền tảng quan trọng nhất của CSS: chọn theo thẻ HTML, theo nhóm <code>.class</code>, theo định danh duy nhất <code>#id</code>, chọn toàn bộ <code>*</code> và kết hợp nhiều bộ chọn.</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="basic" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Bảng cú pháp cơ bản &amp; Khi nào nên dùng</h2>
+            <table class="selector-table">
+                <thead>
+                    <tr>
+                        <th>Selector</th>
+                        <th>Tên gọi</th>
+                        <th>Ý nghĩa &amp; Ví dụ thực tế</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>*</code></td>
+                        <td>Universal</td>
+                        <td>Chọn mọi thẻ trên trang. Thường dùng đầu file CSS: <code>* { box-sizing: border-box; }</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>tag</code></td>
+                        <td>Type / Element</td>
+                        <td>Chọn tất cả thẻ cùng tên. Ví dụ: <code>p { line-height: 1.6; }</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>.class</code></td>
+                        <td>Class</td>
+                        <td>Dùng lại được cho nhiều phần tử khác nhau. Một thẻ có thể mang nhiều class cách nhau bởi dấu cách.</td>
+                    </tr>
+                    <tr>
+                        <td><code>#id</code></td>
+                        <td>ID</td>
+                        <td>Mỗi <code>id</code> chỉ nên xuất hiện 1 lần trên trang (thường dùng cho vùng chính hoặc neo <code>#top</code>).</td>
+                    </tr>
+                    <tr>
+                        <td><code>.a.b</code></td>
+                        <td>Compound (Kép)</td>
+                        <td>Chọn phần tử có <strong>cả hai</strong> class <code>a</code> và <code>b</code> (viết liền không có khoảng trắng!).</td>
+                    </tr>
+                    <tr>
+                        <td><code>A, B</code></td>
+                        <td>Grouping</td>
+                        <td>Áp dụng chung 1 bộ thuộc tính cho nhiều selector để tránh lặp code.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="callout callout-warn">
+                <strong>Lỗi hay gặp:</strong> Viết <code>.btn .primary</code> (có dấu cách) khác hoàn toàn với <code>.btn.primary</code> (không dấu cách). Có dấu cách nghĩa là tìm <code>.primary</code> nằm <em>bên trong</em> <code>.btn</code>; viết liền nghĩa là một thẻ mang đồng thời cả 2 class!
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>2. Phòng thí nghiệm: Thử Selector trực tiếp</h2>
+            <div class="playground-controls">
+                <input id="selectorInput" class="selector-input" type="text" value=".planet" placeholder="Nhập CSS selector (vd: p, .planet, #sun, .planet.hot)...">
+                <button id="applySelectorBtn" class="btn btn-primary" type="button">Chạy selector</button>
+            </div>
+            <div class="preset-row">
+                <button class="preset-btn" type="button" data-selector=".planet">.planet</button>
+                <button class="preset-btn" type="button" data-selector=".planet.hot">.planet.hot</button>
+                <button class="preset-btn" type="button" data-selector="#sun">#sun</button>
+                <button class="preset-btn" type="button" data-selector="p">p</button>
+                <button class="preset-btn" type="button" data-selector="h4, span">h4, span</button>
+            </div>
+            <div class="playground-grid">
+                <div id="domPreview" class="dom-preview">
+                    <div id="sun" class="demo-box">Mặt Trời (#sun)</div>
+                    <div class="demo-box planet hot">
+                        <h4>Sao Thủy (.planet.hot)</h4>
+                        <p>Hành tinh gần Mặt Trời nhất.</p>
+                        <span>Nhiệt độ cực cao</span>
+                    </div>
+                    <p class="planet">Trái Đất mang class .planet (thẻ p)</p>
+                </div>
+                <div class="dom-source">
+<pre>&lt;div id="sun"&gt;Mặt Trời (#sun)&lt;/div&gt;
+&lt;div class="planet hot"&gt;
+  &lt;h4&gt;Sao Thủy (.planet.hot)&lt;/h4&gt;
+  &lt;p&gt;Hành tinh gần Mặt Trời nhất.&lt;/p&gt;
+  &lt;span&gt;Nhiệt độ cực cao&lt;/span&gt;
+&lt;/div&gt;
+&lt;p class="planet"&gt;Trái Đất...&lt;/p&gt;</pre>
+                </div>
+            </div>
+            <p id="selectorStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>3. Trắc nghiệm nhanh Bài 1</h2>
+            <div class="quiz-item" data-answer="b" data-explain="Viết liền .card.active (không khoảng trắng) để chọn phần tử có đồng thời cả 2 class.">
+                <h4>Câu 1: Để chọn thẻ <code>&lt;div class="card active"&gt;</code> (mang cả 2 class), bạn viết thế nào?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">.card .active</button>
+                    <button class="quiz-opt" type="button" data-choice="b">.card.active</button>
+                    <button class="quiz-opt" type="button" data-choice="c">#card.active</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+
+            <div class="quiz-item" data-answer="a" data-explain="Class có thể gắn cho nhiều thẻ khác nhau, còn ID chỉ nên dùng cho 1 phần tử duy nhất.">
+                <h4>Câu 2: Khi muốn áp dụng cùng 1 kiểu nút bấm cho 10 nút trên trang, bạn nên dùng gì?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">Class (ví dụ .btn)</button>
+                    <button class="quiz-opt" type="button" data-choice="b">ID giống nhau cho cả 10 nút</button>
+                    <button class="quiz-opt" type="button" data-choice="c">Bộ chọn toàn cục *</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>

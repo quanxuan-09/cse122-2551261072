@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 7 · Thử Thách Thực Hành Tổng Hợp</title>
+    <link rel="stylesheet" href="../css/space.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="../index.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>← Quay lại Hệ Mặt Trời</span>
+        </a>
+        <div class="controls">
+            <a href="specificity.html" class="btn">← Độ ưu tiên</a>
+            <a href="../index.html" class="btn btn-primary">Về trang chủ</a>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <nav class="planet-nav-pills" aria-label="Lộ trình bài học">
+            <a href="intro-css.html" class="btn">0. CSS là gì?</a>
+            <a href="basic.html" class="btn">1. Cơ bản</a>
+            <a href="attribute.html" class="btn">2. Thuộc tính</a>
+            <a href="combinators.html" class="btn">3. Tổ hợp</a>
+            <a href="pseudo-classes.html" class="btn">4. Lớp giả</a>
+            <a href="pseudo-elements.html" class="btn">5. Phần tử giả</a>
+            <a href="specificity.html" class="btn">6. Độ ưu tiên</a>
+            <a href="practice.html" class="btn active">7. Thực hành</a>
+        </nav>
+
+        <section class="hero-panel">
+            <div class="hero-left">
+                <div class="hero-planet-visual">
+                    <span class="planet-sphere p-practice"></span>
+                </div>
+                <div>
+                    <h1>Bài 7 · Sao Thiên Vương — Thử Thách Tổng Hợp</h1>
+                    <p>Hoàn thành 6 màn viết Selector nhắm đúng phần tử mục tiêu (viền xanh nét đứt) và trả lời bộ câu hỏi ôn tập tổng kết khóa học!</p>
+                </div>
+            </div>
+            <button id="markCompleteBtn" data-lesson-id="practice" class="btn btn-primary" type="button">Đánh dấu hoàn thành bài học</button>
+        </section>
+
+        <section class="panel">
+            <h2>1. Đấu trường Selector (6 màn vượt ải)</h2>
+            <div id="challengeTabs" class="challenge-tabs"></div>
+            <p id="challengePrompt" style="margin:0 0 12px;"></p>
+
+            <div class="playground-controls">
+                <input id="challengeInput" class="selector-input" type="text" placeholder="Gõ câu trả lời CSS selector của bạn tại đây...">
+                <button id="checkChallengeBtn" class="btn btn-primary" type="button">Kiểm tra đáp án</button>
+            </div>
+
+            <div class="playground-grid">
+                <div id="challengeDom" class="dom-preview">
+                    <div class="demo-box">
+                        <strong>Hệ Mặt Trời thực hành</strong>
+                        <ul id="inner-zone" class="demo-list">
+                            <li class="rocky">Sao Thủy (.rocky)</li>
+                            <li class="rocky">Sao Kim (.rocky)</li>
+                            <li class="rocky earth">Trái Đất (.rocky.earth)</li>
+                            <li class="rocky">Sao Hỏa (.rocky)</li>
+                            <li>
+                                Vành đai tiểu hành tinh
+                                <ul class="demo-list">
+                                    <li>Ceres (lồng bên trong)</li>
+                                </ul>
+                            </li>
+                            <li data-rings="thin">Sao Mộc (data-rings="thin")</li>
+                            <li data-rings="bright">Sao Thổ (data-rings="bright")</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dom-source">
+<pre>&lt;ul id="inner-zone"&gt;
+  &lt;li class="rocky"&gt;Sao Thủy&lt;/li&gt;
+  &lt;li class="rocky"&gt;Sao Kim&lt;/li&gt;
+  &lt;li class="rocky earth"&gt;Trái Đất&lt;/li&gt;
+  &lt;li class="rocky"&gt;Sao Hỏa&lt;/li&gt;
+  &lt;li&gt;Vành đai tiểu hành tinh
+    &lt;ul&gt;&lt;li&gt;Ceres&lt;/li&gt;&lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li data-rings="thin"&gt;Sao Mộc&lt;/li&gt;
+  &lt;li data-rings="bright"&gt;Sao Thổ&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                </div>
+            </div>
+            <p id="challengeStatus" class="status-msg"></p>
+        </section>
+
+        <section class="panel">
+            <h2>2. Trắc nghiệm ôn tập tổng hợp</h2>
+            <div class="quiz-item" data-answer="b" data-explain="Dấu &gt; chỉ chọn phần tử con trực tiếp cấp 1, không đi sâu xuống cấp cháu.">
+                <h4>Câu 1: Selector nào chỉ chọn thẻ <code>&lt;p&gt;</code> là con trực tiếp của <code>.box</code>?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">.box p</button>
+                    <button class="quiz-opt" type="button" data-choice="b">.box &gt; p</button>
+                    <button class="quiz-opt" type="button" data-choice="c">.box + p</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+
+            <div class="quiz-item" data-answer="a" data-explain="Để ::before và ::after hiển thị được, bắt buộc phải khai báo thuộc tính content.">
+                <h4>Câu 2: Thuộc tính nào bắt buộc phải có để <code>::before</code> hoặc <code>::after</code> hiển thị?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">content: "";</button>
+                    <button class="quiz-opt" type="button" data-choice="b">display: flex;</button>
+                    <button class="quiz-opt" type="button" data-choice="c">position: relative;</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+
+            <div class="quiz-item" data-answer="c" data-explain="1 ID (1,0,0) luôn thắng nhiều class cộng lại (0,3,0).">
+                <h4>Câu 3: Giữa <code>#menu</code> và <code>.nav.top.active</code>, selector nào thắng khi cùng áp màu chữ?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">.nav.top.active (vì có 3 class)</button>
+                    <button class="quiz-opt" type="button" data-choice="b">Bằng điểm nhau</button>
+                    <button class="quiz-opt" type="button" data-choice="c">#menu (vì có điểm ID = 1,0,0)</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+
+            <div class="quiz-item" data-answer="b" data-explain="Toán tử $= kiểm tra giá trị thuộc tính kết thúc bằng chuỗi chỉ định.">
+                <h4>Câu 4: Để chọn mọi thẻ <code>&lt;a&gt;</code> trỏ tới tệp kết thúc bằng <code>.pdf</code>, ta viết?</h4>
+                <div class="quiz-options">
+                    <button class="quiz-opt" type="button" data-choice="a">a[href^=".pdf"]</button>
+                    <button class="quiz-opt" type="button" data-choice="b">a[href$=".pdf"]</button>
+                    <button class="quiz-opt" type="button" data-choice="c">a[href|=".pdf"]</button>
+                </div>
+                <p class="quiz-feedback"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/playground.js"></script>
+</body>
+</html>
