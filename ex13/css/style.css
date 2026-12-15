@@ -39,6 +39,16 @@ body {
     display: block;
 }
 
+.hai-cham {
+    animation: nhap-nhay 1s steps(2, start) infinite;
+}
+
+@keyframes nhap-nhay {
+    to {
+        visibility: hidden;
+    }
+}
+
 .loi-chao {
     background-color: #ffffff;
     border-radius: 12px;
