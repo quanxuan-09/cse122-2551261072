@@ -22,7 +22,7 @@ const kyQuanList = [
     {
         ten: '5. Đồng bằng sông Cửu Long',
         moTa: 'Vựa lúa, miệt vườn sông nước trù phú miền Nam.',
-        anh: 'images/5-mekong.jpg'
+        anh: 'images/5-dbs-cuu-long.jpg'
     },
     {
         ten: '6. Động Phong Nha',
