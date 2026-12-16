@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 16: Danh sách việc cần làm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="ung-dung">
+        <header class="dau-trang">
+            <h1>Danh sách việc cần làm</h1>
+            <p>Ghi lại công việc và theo dõi tiến độ của bạn.</p>
+        </header>
+
+        <form class="thanh-nhap" id="form-viec">
+            <label class="sr-only" for="input-viec">Công việc mới</label>
+            <input
+                id="input-viec"
+                name="cong-viec"
+                type="text"
+                placeholder="Nhập việc cần làm..."
+                autocomplete="off"
+            >
+            <button type="submit">Thêm</button>
+        </form>
+        <p class="thong-bao" id="thong-bao" role="status" aria-live="polite"></p>
+
+        <ul class="danh-sach" id="danh-sach" aria-label="Danh sách công việc"></ul>
+
+        <footer class="chan-trang" id="chan-trang" aria-live="polite">
+            Còn 0 việc chưa hoàn thành
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
