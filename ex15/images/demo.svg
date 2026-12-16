@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title description">
+  <title id="title">Demo máy tính bỏ túi bài 15</title>
+  <desc id="description">Máy tính nền tối hiển thị phép tính 12 nhân 3 và kết quả 36.</desc>
+  <rect width="720" height="480" rx="24" fill="#1f2937"/>
+  <rect x="220" y="32" width="280" height="432" rx="20" fill="#111827"/>
+  <rect x="244" y="58" width="232" height="100" rx="12" fill="#022c22"/>
+  <text x="452" y="94" fill="#4ade80" font-family="monospace" font-size="18" text-anchor="end">12 × 3</text>
+  <text x="452" y="140" fill="#4ade80" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="end">36</text>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" dominant-baseline="middle">
+    <rect x="244" y="168" width="48" height="48" rx="9" fill="#dc2626"/><text x="268" y="192" fill="white">C</text>
+    <rect x="305" y="168" width="48" height="48" rx="9" fill="#0d6efd"/><text x="329" y="192" fill="white">(</text>
+    <rect x="366" y="168" width="48" height="48" rx="9" fill="#0d6efd"/><text x="390" y="192" fill="white">)</text>
+    <rect x="427" y="168" width="49" height="48" rx="9" fill="#0d6efd"/><text x="451" y="192" fill="white">÷</text>
+    <rect x="244" y="222" width="48" height="48" rx="9" fill="#25313f"/><text x="268" y="246" fill="white">7</text>
+    <rect x="305" y="222" width="48" height="48" rx="9" fill="#25313f"/><text x="329" y="246" fill="white">8</text>
+    <rect x="366" y="222" width="48" height="48" rx="9" fill="#25313f"/><text x="390" y="246" fill="white">9</text>
+    <rect x="427" y="222" width="49" height="48" rx="9" fill="#0d6efd"/><text x="451" y="246" fill="white">×</text>
+    <rect x="244" y="276" width="48" height="48" rx="9" fill="#25313f"/><text x="268" y="300" fill="white">4</text>
+    <rect x="305" y="276" width="48" height="48" rx="9" fill="#25313f"/><text x="329" y="300" fill="white">5</text>
+    <rect x="366" y="276" width="48" height="48" rx="9" fill="#25313f"/><text x="390" y="300" fill="white">6</text>
+    <rect x="427" y="276" width="49" height="48" rx="9" fill="#0d6efd"/><text x="451" y="300" fill="white">−</text>
+    <rect x="244" y="330" width="48" height="48" rx="9" fill="#25313f"/><text x="268" y="354" fill="white">1</text>
+    <rect x="305" y="330" width="48" height="48" rx="9" fill="#25313f"/><text x="329" y="354" fill="white">2</text>
+    <rect x="366" y="330" width="48" height="48" rx="9" fill="#25313f"/><text x="390" y="354" fill="white">3</text>
+    <rect x="427" y="330" width="49" height="48" rx="9" fill="#0d6efd"/><text x="451" y="354" fill="white">+</text>
+    <rect x="244" y="384" width="109" height="48" rx="9" fill="#25313f"/><text x="298" y="408" fill="white">0</text>
+    <rect x="366" y="384" width="48" height="48" rx="9" fill="#25313f"/><text x="390" y="408" fill="white">.</text>
+    <rect x="427" y="384" width="49" height="48" rx="9" fill="#16a34a"/><text x="451" y="408" fill="white">=</text>
+  </g>
+  <text x="360" y="451" fill="#9ca3af" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Bài 15 · Máy tính bỏ túi</text>
+</svg>
