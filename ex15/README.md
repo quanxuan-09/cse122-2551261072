@@ -15,6 +15,7 @@ Giao diện gồm màn hình hiển thị biểu thức và kết quả, cùng b
 
 ```text
 ex15/
+├── README.md          # Hướng dẫn bài tập
 ├── index.html          # Khung trang và các nút máy tính
 ├── css/
 │   └── style.css       # Bố cục và giao diện máy tính
@@ -33,7 +34,7 @@ ex15/
 
 ## Ảnh demo
 
-![Ảnh demo máy tính bỏ túi bài 15](ex15/images/demo.svg)
+![Ảnh demo máy tính bỏ túi bài 15](images/demo.svg)
 
 ## Công nghệ sử dụng
 
