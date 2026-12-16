@@ -42,6 +42,4 @@ ex15/
 - CSS3 tạo bố cục lưới, màu sắc và hiệu ứng tương tác.
 - JavaScript xử lý sự kiện bàn phím và tính toán biểu thức.
 
-## Tác giả
 
-quanxuan-09
