@@ -1,0 +1,211 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    background: #eef2f6;
+    color: #263238;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.cong-thong-tin {
+    display: grid;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    grid-template-columns: 200px minmax(0, 1fr) 230px;
+    gap: 18px;
+    width: min(100%, 1200px);
+    margin: 0 auto;
+}
+
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 150px;
+    padding: 24px 30px;
+    border-radius: 10px;
+    background:
+        radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.18) 0 3px, transparent 4px),
+        linear-gradient(115deg, #c62828, #8e0000);
+    color: #ffffff;
+}
+
+.logo {
+    display: grid;
+    width: 88px;
+    height: 88px;
+    flex: 0 0 88px;
+    place-items: center;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    background: #ffffff;
+    color: #b71c1c;
+    font-size: 1.4rem;
+    font-weight: 900;
+    box-shadow: 0 5px 16px rgba(60, 0, 0, 0.25);
+}
+
+.banner-nhan {
+    margin: 0 0 4px;
+    color: #ffe0b2;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: clamp(1.45rem, 3vw, 2.2rem);
+}
+
+.menu {
+    grid-area: menu;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-self: start;
+    padding: 18px 14px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #c62828, #8e0000);
+    color: #ffffff;
+}
+
+.menu h2 {
+    margin: 0 4px 8px;
+    font-size: 1.1rem;
+}
+
+.menu a {
+    padding: 10px;
+    border-radius: 6px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    background: rgba(255, 255, 255, 0.16);
+    outline: none;
+}
+
+.noi-dung-chinh {
+    grid-area: main;
+    display: grid;
+    align-content: start;
+    gap: 14px;
+}
+
+.the-noi-dung,
+.the-quang-cao {
+    padding: 18px;
+    border: 1px solid #e3e8ef;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 6px 16px rgba(25, 45, 70, 0.06);
+}
+
+.the-noi-dung {
+    position: relative;
+    overflow: hidden;
+}
+
+.the-noi-dung h2,
+.the-quang-cao h2 {
+    margin: 0 0 8px;
+    color: #a51f24;
+    font-size: 1.1rem;
+}
+
+.the-noi-dung p,
+.the-quang-cao p:last-child {
+    margin: 0;
+    color: #56616f;
+}
+
+.so-thu-tu {
+    float: right;
+    color: #f2dada;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.quang-cao {
+    grid-area: qc;
+    display: grid;
+    align-content: start;
+    gap: 14px;
+}
+
+.the-quang-cao {
+    background: linear-gradient(145deg, #fff7ed, #ffffff 70%);
+}
+
+.quang-cao-phu {
+    background: linear-gradient(145deg, #eff6ff, #ffffff 70%);
+}
+
+.quang-cao-nhan {
+    margin: 0 0 7px;
+    color: #b45309;
+    font-size: 0.72rem;
+    font-weight: 800;
+}
+
+@media (max-width: 850px) {
+    .cong-thong-tin {
+        grid-template-areas:
+            "banner banner"
+            "menu main"
+            "qc qc";
+        grid-template-columns: 190px minmax(0, 1fr);
+    }
+
+    .quang-cao {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .cong-thong-tin {
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .banner {
+        gap: 14px;
+        padding: 18px;
+    }
+
+    .logo {
+        width: 64px;
+        height: 64px;
+        flex-basis: 64px;
+        font-size: 1.1rem;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .menu h2 {
+        grid-column: 1 / -1;
+    }
+
+    .quang-cao {
+        grid-template-columns: 1fr;
+    }
+}
