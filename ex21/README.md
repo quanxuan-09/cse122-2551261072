@@ -2,6 +2,14 @@
 
 Trang cổng thông tin chia nội dung thành banner, menu điều hướng, nội dung chính và vùng quảng bá.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 21](screenshots/demo.svg)
+
+Ảnh SVG minh họa bố cục cổng thông tin.
+
 ## Yêu cầu đã thực hiện
 
 - Dùng `grid-template-areas` để định nghĩa bản đồ `banner`, `menu`, `main` và `qc`.
@@ -17,8 +25,10 @@ Trang cổng thông tin chia nội dung thành banner, menu điều hướng, n�
 ex21/
 ├── README.md
 ├── index.html
-└── css/
+├── css/
     └── style.css
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
