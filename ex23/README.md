@@ -2,6 +2,14 @@
 
 Thư viện sáu ảnh danh thắng Việt Nam hiển thị trên lưới responsive ba cột.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 23](screenshots/demo.svg)
+
+Ảnh SVG minh họa thư viện ảnh và các lớp phủ chú thích.
+
 ## Yêu cầu đã thực hiện
 
 - Mỗi ô ảnh `.o-anh` cao 180px, bo góc 12px, có bóng đổ và cắt phần ảnh tràn bằng `overflow: hidden`.
@@ -18,13 +26,15 @@ ex23/
 ├── index.html
 ├── css/
 │   └── style.css
-└── images/
+├── images/
     ├── 1-vinh-ha-long.jpg
     ├── 2-son-doong.jpg
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-dbs-cuu-long.jpg
     └── 6-phong-nha.jpg
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
