@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title">
+    <title id="title">Demo trang giới thiệu Mũi Né</title>
+    <defs>
+        <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#83b5cc"/><stop offset="1" stop-color="#f8dda0"/></linearGradient>
+        <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#f6c56d"/><stop offset="1" stop-color="#bd6338"/></linearGradient>
+    </defs>
+    <rect width="960" height="560" rx="24" fill="#f7f4ed"/>
+    <rect x="30" y="30" width="900" height="500" rx="18" fill="#fffdf8"/>
+    <rect x="66" y="82" width="330" height="396" rx="12" fill="url(#sky)"/>
+    <circle cx="306" cy="156" r="38" fill="#fff2b0"/>
+    <path d="M66 290 Q160 224 250 286 T396 256 V478 H66Z" fill="#dc9148"/>
+    <path d="M66 350 Q178 267 278 340 T396 316 V478 H66Z" fill="url(#sand)"/>
+    <path d="M66 408 Q168 344 278 398 T396 372 V478 H66Z" fill="#b85d35"/>
+    <text x="448" y="144" fill="#c9a227" font-family="Arial,sans-serif" font-size="31" font-weight="700">Mũi Né – Huyền bí</text>
+    <text x="448" y="182" fill="#c9a227" font-family="Arial,sans-serif" font-size="31" font-weight="700">và quyến rũ</text>
+    <rect x="444" y="214" width="430" height="264" rx="12" fill="#fffaf0" stroke="#e07b00" stroke-width="3" stroke-dasharray="10 7"/>
+    <rect x="472" y="246" width="89" height="26" rx="4" fill="#ffedc2"/>
+    <text x="480" y="265" fill="#b45000" font-family="Arial,sans-serif" font-size="17" font-weight="700">Mũi Né</text>
+    <g fill="#403a32" font-family="Arial,sans-serif" font-size="17">
+        <text x="570" y="265">là nơi biển và cát hòa vào nhau,</text>
+        <text x="472" y="306">tạo nên vùng đất đầy nắng gió.</text>
+        <text x="472" y="347">Những đồi cát đổi sắc theo ánh mặt trời</text>
+        <text x="472" y="388">là món quà thiên nhiên của Phan Thiết.</text>
+        <text x="472" y="439">Biển xanh, làng chài và triền cát rộng mở.</text>
+    </g>
+</svg>
