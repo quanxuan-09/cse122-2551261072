@@ -2,6 +2,14 @@
 
 Trang minh họa hai chủ đề màu và nút gạt để chuyển đổi giữa chế độ sáng, tối.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 22](screenshots/demo.svg)
+
+Ảnh SVG minh họa bảng màu sáng/tối và nút gạt.
+
 ## Yêu cầu đã thực hiện
 
 - Khai báo các biến `--nen`, `--chu`, `--the`, `--vien` và `--nhan` trong `:root`.
@@ -18,8 +26,12 @@ ex22/
 ├── index.html
 ├── css/
 │   └── style.css
-└── js/
+├── js/
     └── script.js
+└── screenshots/
+    └── demo.svg
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
