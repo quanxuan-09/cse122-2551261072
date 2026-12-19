@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title">
+    <title id="title">Demo phòng thí nghiệm hiệu ứng ảnh</title>
+    <rect width="960" height="560" rx="24" fill="#edf2f7"/>
+    <text x="480" y="58" text-anchor="middle" fill="#0d6efd" font-family="Arial,sans-serif" font-size="15" font-weight="700">CSS3 FILTER &amp; TRANSFORM</text>
+    <text x="480" y="104" text-anchor="middle" fill="#1f2937" font-family="Arial,sans-serif" font-size="31" font-weight="700">Phòng thí nghiệm hiệu ứng ảnh</text>
+    <rect x="34" y="134" width="892" height="280" rx="18" fill="#1c2226"/>
+    <ellipse cx="480" cy="348" rx="112" ry="15" fill="#101416"/>
+    <path d="M480 349 C472 284 490 245 476 190" fill="none" stroke="#4b7950" stroke-width="9"/>
+    <path d="M474 298 Q420 270 398 284 Q427 314 474 311 M484 322 Q535 285 559 299 Q533 331 486 337" fill="#527e4f"/>
+    <g fill="#cf173e" stroke="#fa7184" stroke-width="3">
+        <ellipse cx="480" cy="190" rx="24" ry="48"/>
+        <ellipse cx="480" cy="190" rx="24" ry="48" transform="rotate(60 480 190)"/>
+        <ellipse cx="480" cy="190" rx="24" ry="48" transform="rotate(120 480 190)"/>
+    </g>
+    <circle cx="480" cy="190" r="13" fill="#f6bc45"/>
+    <text x="480" y="395" text-anchor="middle" fill="#e0b638" font-family="Georgia,serif" font-size="32" font-style="italic" font-weight="700">Special For You</text>
+    <g font-family="Arial,sans-serif" font-size="14" font-weight="700">
+        <rect x="36" y="450" width="83" height="42" rx="8" fill="#0d6efd"/><text x="77" y="477" text-anchor="middle" fill="white">Gray</text>
+        <rect x="130" y="450" width="83" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="171" y="477" text-anchor="middle" fill="#344054">Xray</text>
+        <rect x="224" y="450" width="90" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="269" y="477" text-anchor="middle" fill="#344054">Invert</text>
+        <rect x="325" y="450" width="100" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="375" y="477" text-anchor="middle" fill="#344054">Flip H</text>
+        <rect x="436" y="450" width="104" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="488" y="477" text-anchor="middle" fill="#344054">Flip V</text>
+        <rect x="551" y="450" width="90" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="596" y="477" text-anchor="middle" fill="#344054">Glow</text>
+        <rect x="652" y="450" width="112" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="708" y="477" text-anchor="middle" fill="#344054">Shadow</text>
+        <rect x="775" y="450" width="146" height="42" rx="8" fill="white" stroke="#cbd5e1"/><text x="848" y="477" text-anchor="middle" fill="#344054">Bold Shadow</text>
+    </g>
+</svg>
