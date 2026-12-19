@@ -2,6 +2,14 @@
 
 Trang giới thiệu món ăn mùa nước nổi với bố cục bài viết hai cột và hộp danh sách đặc sản miền Nam.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 18](screenshots/demo.svg)
+
+Ảnh SVG minh họa bố cục trang.
+
 ## Yêu cầu đã thực hiện
 
 - Tiêu đề “Bông điên điển” và phụ đề “Món ngon mùa nước nổi” dùng màu `#E65100`; phụ đề nhỏ hơn và nét thường.
@@ -18,8 +26,10 @@ ex18/
 ├── index.html
 ├── css/
 │   └── style.css
-└── images/
+├── images/
     └── Am_thuc.jpg
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
