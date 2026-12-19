@@ -2,6 +2,14 @@
 
 Trang thử nghiệm 13 hiệu ứng ảnh, chuyển đổi ngay khi chọn nút tương ứng.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 20](screenshots/demo.svg)
+
+Ảnh SVG minh họa giao diện và các nút hiệu ứng.
+
 ## Yêu cầu đã thực hiện
 
 - Khung xem ảnh nền `#1c2226`, bo góc 12px, có ảnh hoa và chữ “Special For You” màu vàng ánh kim.
@@ -20,8 +28,12 @@ ex20/
 │   └── style.css
 ├── images/
 │   └── hoa-hong.jpg
-└── js/
+├── js/
     └── script.js
+└── screenshots/
+    └── demo.svg
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
