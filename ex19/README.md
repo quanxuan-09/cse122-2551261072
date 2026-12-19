@@ -2,6 +2,14 @@
 
 Trang giới thiệu Mũi Né với ảnh minh họa bên trái, tiêu đề vàng đồng và khung nội dung viền nét đứt.
 
+**Tác giả:** quanxuan
+
+## Ảnh demo
+
+![Giao diện demo bài 19](screenshots/demo.svg)
+
+Ảnh SVG minh họa bố cục trang.
+
 ## Yêu cầu đã thực hiện
 
 - Bố cục hai cột với cột ảnh rộng 300px và cột nội dung co giãn.
@@ -18,8 +26,10 @@ ex19/
 ├── index.html
 ├── css/
 │   └── style.css
-└── images/
+├── images/
     └── 1-vinh-ha-long.jpg
+└── screenshots/
+    └── demo.svg
 ```
 
 ## Cách chạy
