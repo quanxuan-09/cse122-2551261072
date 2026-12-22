@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#f4f6f8"/>
+  <rect width="900" height="58" fill="#0d6efd"/>
+  <text x="55" y="36" fill="#fff" font-family="Arial" font-size="16" font-weight="700">CSE.TLU Travel</text>
+  <g fill="#fff" font-family="Arial" font-size="12">
+    <text x="610" y="36">Trang chủ</text><text x="685" y="36">Điểm đến</text><text x="755" y="36">Tour</text><text x="805" y="36">Liên hệ</text>
+  </g>
+  <rect x="55" y="82" width="790" height="112" rx="8" fill="#fff" stroke="#e2e6ea"/>
+  <text x="80" y="125" fill="#212529" font-family="Arial" font-size="26" font-weight="700">Khám phá Việt Nam</text>
+  <text x="80" y="153" fill="#6c757d" font-family="Arial" font-size="13">Giao diện sử dụng Bootstrap Navbar và Grid 12 cột</text>
+  <rect x="80" y="164" width="115" height="30" rx="5" fill="#0d6efd"/><text x="137" y="184" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="700">Đặt tour ngay</text>
+
+  <g font-family="Arial">
+    <rect x="55" y="220" width="240" height="250" rx="8" fill="#fff" stroke="#e2e6ea"/>
+    <rect x="330" y="220" width="240" height="250" rx="8" fill="#fff" stroke="#e2e6ea"/>
+    <rect x="605" y="220" width="240" height="250" rx="8" fill="#fff" stroke="#e2e6ea"/>
+    <rect x="67" y="232" width="216" height="120" rx="5" fill="#1f7a8c"/>
+    <rect x="342" y="232" width="216" height="120" rx="5" fill="#4f7c55"/>
+    <rect x="617" y="232" width="216" height="120" rx="5" fill="#7a8796"/>
+    <g fill="#212529">
+      <text x="80" y="375" font-size="17" font-weight="700">Vịnh Hạ Long</text>
+      <text x="355" y="375" font-size="17" font-weight="700">Thác Bản Giốc</text>
+      <text x="630" y="375" font-size="17" font-weight="700">Đỉnh Fansipan</text>
+    </g>
+    <g fill="#6c757d" font-size="12">
+      <text x="80" y="399">Kỳ quan thiên nhiên thế giới</text>
+      <text x="355" y="399">Thác nước hùng vĩ biên giới</text>
+      <text x="630" y="399">Nóc nhà Đông Dương</text>
+    </g>
+    <g fill="#fff" stroke="#0d6efd" stroke-width="1">
+      <rect x="80" y="420" width="82" height="32" rx="5"/><rect x="355" y="420" width="82" height="32" rx="5"/><rect x="630" y="420" width="82" height="32" rx="5"/>
+    </g>
+    <g fill="#0d6efd" font-size="12" text-anchor="middle">
+      <text x="121" y="441" stroke="none">Xem thêm</text><text x="396" y="441" stroke="none">Xem thêm</text><text x="671" y="441" stroke="none">Xem thêm</text>
+    </g>
+  </g>
+  <rect y="510" width="900" height="50" fill="#212529"/>
+  <text x="450" y="540" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12">© 2026 CSE.TLU - Bootstrap</text>
+</svg>
