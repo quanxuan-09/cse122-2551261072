@@ -13,3 +13,7 @@ Biểu mẫu đăng ký CLB Lập trình Web sử dụng Bootstrap 6 và JavaScr
 - Sử dụng `select`, `textarea`, nút reset và nút submit theo yêu cầu.
 - JavaScript chặn tải lại trang, kiểm tra `checkValidity()` và hiển thị kết quả.
 - Nút reset làm ẩn lại hộp thông báo.
+
+## Cách chạy
+
+Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
