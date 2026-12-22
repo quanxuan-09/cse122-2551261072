@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: #f4f6fb;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pricing {
+    width: min(1120px, calc(100% - 40px));
+    margin: 30px auto;
+    padding: 28px 36px 34px;
+    border: 1px solid #dde3ee;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.pricing-header {
+    text-align: center;
+}
+
+.pricing-header h1 {
+    margin: 0 0 4px;
+    font-size: 26px;
+}
+
+.pricing-header p {
+    margin: 0 0 24px;
+    color: #a0a0ad;
+    font-size: 12px;
+}
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    align-items: center;
+}
+
+.plan {
+    position: relative;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 20px 18px;
+    border: 1px solid #edf0f5;
+    border-radius: 8px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.plan.hot {
+    min-height: 320px;
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px);
+    box-shadow: 0 12px 28px rgba(79, 70, 229, 0.22);
+}
+
+.plan-level {
+    display: inline-block;
+    min-height: 18px;
+    color: #4f46e5;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.plan h2 {
+    margin: 10px 0 4px;
+    color: #4b5563;
+    font-size: 18px;
+}
+
+.popular {
+    position: absolute;
+    color: #4f46e5;
+    font-size: 10px;
+    font-weight: 800;
+    transform: translateY(-18px);
+}
+
+.plan.hot .plan-level {
+    margin-top: 0;
+}
+
+.price {
+    margin: 6px 0 14px;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.price span {
+    color: #98a0af;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.features {
+    flex: 1;
+    margin: 0 0 16px;
+    padding: 0;
+    color: #667085;
+    font-size: 13px;
+    line-height: 1.8;
+    list-style: none;
+}
+
+.plan-button {
+    width: 100%;
+    min-height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.plan-button.primary {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.plan-button.secondary {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: start;
+    }
+
+    .pricing {
+        width: min(480px, calc(100% - 24px));
+        padding: 24px 18px;
+    }
+
+    .plans {
+        grid-template-columns: 1fr;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+}
