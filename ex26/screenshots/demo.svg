@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#f1f5f9"/>
+  <rect x="165" y="50" width="570" height="520" rx="8" fill="#fff" stroke="#dfe3e8"/>
+  <rect x="165" y="50" width="570" height="42" rx="8" fill="#198754"/><rect x="165" y="84" width="570" height="8" fill="#198754"/>
+  <text x="450" y="77" text-anchor="middle" fill="#fff" font-family="Arial" font-size="15" font-weight="700">Đăng ký Câu lạc bộ Lập trình Web</text>
+  <g font-family="Arial" font-size="12">
+    <text x="205" y="130" font-weight="700">Họ và tên</text><rect x="205" y="140" width="235" height="34" rx="4" fill="#fff" stroke="#d0d5dd"/>
+    <text x="205" y="162" fill="#98a2b3">Nguyễn Văn A</text>
+    <text x="460" y="130" font-weight="700">Mã sinh viên</text><rect x="460" y="140" width="235" height="34" rx="4" fill="#fff" stroke="#d0d5dd"/>
+    <text x="460" y="162" fill="#98a2b3">2251172001</text>
+    <text x="205" y="200" font-weight="700">Email</text><rect x="205" y="210" width="235" height="34" rx="4" fill="#fff" stroke="#d0d5dd"/>
+    <text x="205" y="232" fill="#98a2b3">sv@tlu.edu.vn</text>
+    <text x="460" y="200" font-weight="700">Lớp</text><rect x="460" y="210" width="235" height="34" rx="4" fill="#fff" stroke="#d0d5dd"/><text x="475" y="232">64KTPM1</text>
+    <text x="205" y="275" font-weight="700">Kỹ năng yêu thích</text>
+    <circle cx="210" cy="300" r="6" fill="#fff" stroke="#198754" stroke-width="3"/><text x="224" y="305">HTML5 / CSS3</text>
+    <circle cx="355" cy="300" r="6" fill="#fff" stroke="#98a2b3"/><text x="369" y="305">JavaScript</text>
+    <circle cx="500" cy="300" r="6" fill="#fff" stroke="#98a2b3"/><text x="514" y="305">Bootstrap 6</text>
+    <text x="205" y="335" font-weight="700">Mục tiêu tham gia</text><rect x="205" y="345" width="490" height="72" rx="4" fill="#fff" stroke="#d0d5dd"/>
+    <text x="205" y="368" fill="#98a2b3">Giới thiệu ngắn gọn về bản thân...</text>
+    <rect x="205" y="438" width="14" height="14" rx="3" fill="#198754"/><text x="226" y="450">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</text>
+    <rect x="490" y="480" width="88" height="38" rx="5" fill="#e5e7eb"/><text x="534" y="504" text-anchor="middle" font-weight="700">Nhập lại</text>
+    <rect x="586" y="480" width="109" height="38" rx="5" fill="#198754"/><text x="640" y="504" text-anchor="middle" fill="#fff" font-weight="700">Đăng ký ngay</text>
+  </g>
+</svg>

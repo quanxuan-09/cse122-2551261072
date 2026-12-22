@@ -1,0 +1,37 @@
+.club-card {
+    max-width: 720px;
+}
+
+.club-card .card-header {
+    padding: 11px 16px;
+}
+
+.form-field {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 10px;
+}
+
+.form-field:has(.form-control),
+.form-field:has(textarea) {
+    grid-template-columns: 1fr;
+}
+
+.form-field .form-label {
+    margin-bottom: 0;
+}
+
+.form-field:has(.form-control) .form-label,
+.form-field:has(textarea) .form-label {
+    margin-bottom: 2px;
+}
+
+.form-group .form-label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.radio,
+.check {
+    margin-top: 3px;
+}
