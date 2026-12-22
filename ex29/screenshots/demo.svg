@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#eef2f7"/>
+  <rect x="95" y="70" width="710" height="420" rx="8" fill="#fff" stroke="#dfe3e8"/>
+  <text x="130" y="116" fill="#212529" font-family="Arial" font-size="21" font-weight="700">Bảng kết quả học tập</text>
+  <rect x="640" y="92" width="125" height="30" rx="15" fill="#0d6efd"/><text x="702" y="112" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="700">Học kỳ 2 - 2026</text>
+  <rect x="130" y="145" width="640" height="265" rx="4" fill="#fff" stroke="#dee2e6"/>
+  <rect x="130" y="145" width="640" height="42" fill="#212529"/>
+  <g fill="#fff" font-family="Arial" font-size="12" font-weight="700"><text x="145" y="171">#</text><text x="205" y="171">Mã SV</text><text x="330" y="171">Họ và tên</text><text x="510" y="171">Lớp</text><text x="605" y="171">Điểm TB</text><text x="690" y="171">Trạng thái</text></g>
+  <g fill="#212529" font-family="Arial" font-size="12">
+    <g><rect x="130" y="187" width="640" height="40" fill="#f8f9fa"/><text x="145" y="212">1</text><text x="205" y="212">2251172001</text><text x="330" y="212">Nguyễn Văn An</text><text x="510" y="212">64KTPM1</text><text x="605" y="212">8.6</text><rect x="690" y="198" width="45" height="20" rx="10" fill="#198754"/><text x="712" y="212" text-anchor="middle" fill="#fff">Đạt</text></g>
+    <g><text x="145" y="252">2</text><text x="205" y="252">2251172002</text><text x="330" y="252">Trần Thị Bình</text><text x="510" y="252">64KTPM1</text><text x="605" y="252">7.9</text><rect x="690" y="238" width="45" height="20" rx="10" fill="#198754"/><text x="712" y="252" text-anchor="middle" fill="#fff">Đạt</text></g>
+    <g><rect x="130" y="267" width="640" height="40" fill="#f8f9fa"/><text x="145" y="292">3</text><text x="205" y="292">2251172003</text><text x="330" y="292">Lê Hoàng Cường</text><text x="510" y="292">64KTPM2</text><text x="605" y="292">6.5</text><rect x="690" y="278" width="45" height="20" rx="10" fill="#198754"/><text x="712" y="292" text-anchor="middle" fill="#fff">Đạt</text></g>
+    <g><text x="145" y="332">4</text><text x="205" y="332">2251172004</text><text x="330" y="332">Phạm Minh Dũng</text><text x="510" y="332">64KTPM2</text><text x="605" y="332">4.2</text><rect x="690" y="318" width="55" height="20" rx="10" fill="#ffc107"/><text x="717" y="332" text-anchor="middle" fill="#212529">Thi lại</text></g>
+    <g><rect x="130" y="347" width="640" height="40" fill="#f8f9fa"/><text x="145" y="372">5</text><text x="205" y="372">2251172005</text><text x="330" y="372">Hoàng Thu Hà</text><text x="510" y="372">64CNTT1</text><text x="605" y="372">9.1</text><rect x="690" y="358" width="45" height="20" rx="10" fill="#198754"/><text x="712" y="372" text-anchor="middle" fill="#fff">Đạt</text></g>
+  </g>
+  <g font-family="Arial" font-size="12" text-anchor="middle">
+    <rect x="310" y="432" width="58" height="32" rx="5" fill="#f8f9fa" stroke="#dee2e6"/><text x="339" y="453" fill="#adb5bd">Trước</text>
+    <rect x="368" y="432" width="34" height="32" rx="5" fill="#0d6efd"/><text x="385" y="453" fill="#fff">1</text>
+    <rect x="402" y="432" width="34" height="32" rx="5" fill="#fff" stroke="#dee2e6"/><text x="419" y="453">2</text>
+    <rect x="436" y="432" width="34" height="32" rx="5" fill="#fff" stroke="#dee2e6"/><text x="453" y="453">3</text>
+  </g>
+</svg>
