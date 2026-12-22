@@ -145,6 +145,14 @@ body {
     background: linear-gradient(145deg, #fff7ed, #ffffff 70%);
 }
 
+.quang-cao-anh {
+    display: block;
+    width: 100%;
+    height: 112px;
+    margin-bottom: 14px;
+    object-fit: contain;
+}
+
 .quang-cao-phu {
     background: linear-gradient(145deg, #eff6ff, #ffffff 70%);
 }

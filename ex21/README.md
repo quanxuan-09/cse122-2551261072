@@ -17,7 +17,7 @@ Trang cổng thông tin chia nội dung thành banner, menu điều hướng, n�
 - Menu dọc rộng 200px có bốn liên kết theo đề bài.
 - Nội dung chính có bốn mục học tập; cột phải có hai thẻ quảng bá.
 - CSS Grid chuyển sang hai cột ở màn hình vừa và một cột ở màn hình nhỏ.
-- Các ảnh gốc `LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif` và `Qcao02.gif` không có trong thư mục đề bài; logo và banner được dựng bằng CSS, vùng quảng bá dùng thẻ HTML/CSS để không phụ thuộc ảnh ngoài.
+- Các ảnh gốc `LogoTT.gif`, `Nen_banner.jpg`, `Qcao01.gif` và `Qcao02.gif` không có trong thư mục đề bài; logo và banner được dựng bằng CSS, hai thẻ quảng bá dùng ảnh SVG minh họa trong `images/`.
 
 ## Cấu trúc
 
@@ -26,7 +26,10 @@ ex21/
 ├── README.md
 ├── index.html
 ├── css/
-    └── style.css
+│   └── style.css
+├── images/
+│   ├── practice.svg
+│   └── responsive.svg
 └── screenshots/
     └── demo.svg
 ```
