@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <rect width="900" height="560" fill="#eef2f7"/>
+  <rect width="170" height="560" fill="#212529"/>
+  <text x="85" y="45" text-anchor="middle" fill="#fff" font-family="Arial" font-size="15" font-weight="700">CSE.TLU Admin</text>
+  <line x1="20" x2="150" y1="62" y2="62" stroke="#495057"/>
+  <g font-family="Arial" font-size="13">
+    <rect x="18" y="82" width="134" height="34" rx="6" fill="#0d6efd"/><text x="85" y="104" text-anchor="middle" fill="#fff">Tổng quan</text>
+    <text x="85" y="150" text-anchor="middle" fill="#adb5bd">Sinh viên</text><text x="85" y="190" text-anchor="middle" fill="#adb5bd">Bài tập</text><text x="85" y="230" text-anchor="middle" fill="#adb5bd">Báo cáo</text>
+  </g>
+  <text x="205" y="58" fill="#212529" font-family="Arial" font-size="22" font-weight="700">Bảng điều khiển học phần Web</text>
+  <rect x="730" y="32" width="130" height="34" rx="5" fill="#0d6efd"/><text x="795" y="54" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12">+ Thêm bài tập</text>
+  <g font-family="Arial">
+    <rect x="205" y="95" width="150" height="100" rx="7" fill="#fff" stroke="#e5e7eb"/><text x="220" y="120" fill="#8a94a3" font-size="12">Sinh viên</text><text x="220" y="158" fill="#0d6efd" font-size="26" font-weight="700">128</text><rect x="220" y="173" width="120" height="6" rx="3" fill="#e9ecef"/><rect x="220" y="173" width="96" height="6" rx="3" fill="#0d6efd"/>
+    <rect x="365" y="95" width="150" height="100" rx="7" fill="#fff" stroke="#e5e7eb"/><text x="380" y="120" fill="#8a94a3" font-size="12">Đã nộp</text><text x="380" y="158" fill="#198754" font-size="26" font-weight="700">96</text><rect x="380" y="173" width="120" height="6" rx="3" fill="#e9ecef"/><rect x="380" y="173" width="90" height="6" rx="3" fill="#198754"/>
+    <rect x="525" y="95" width="150" height="100" rx="7" fill="#fff" stroke="#e5e7eb"/><text x="540" y="120" fill="#8a94a3" font-size="12">Chưa nộp</text><text x="540" y="158" fill="#ffc107" font-size="26" font-weight="700">32</text><rect x="540" y="173" width="120" height="6" rx="3" fill="#e9ecef"/><rect x="540" y="173" width="30" height="6" rx="3" fill="#ffc107"/>
+    <rect x="685" y="95" width="175" height="100" rx="7" fill="#fff" stroke="#e5e7eb"/><text x="700" y="120" fill="#8a94a3" font-size="12">Điểm TB</text><text x="700" y="158" fill="#dc3545" font-size="26" font-weight="700">7.8</text><rect x="700" y="173" width="145" height="6" rx="3" fill="#e9ecef"/><rect x="700" y="173" width="113" height="6" rx="3" fill="#dc3545"/>
+  </g>
+  <rect x="205" y="220" width="655" height="270" rx="8" fill="#fff" stroke="#e5e7eb"/>
+  <rect x="205" y="220" width="655" height="48" rx="8" fill="#fff"/><text x="225" y="250" fill="#212529" font-family="Arial" font-size="15" font-weight="700">Tiến độ theo chương</text>
+  <g font-family="Arial" font-size="13" fill="#212529">
+    <line x1="205" x2="860" y1="268" y2="268" stroke="#e9ecef"/><text x="225" y="296">Chương 1: HTML5 Cơ bản</text><rect x="720" y="278" width="120" height="26" rx="13" fill="#198754"/><text x="780" y="296" text-anchor="middle" fill="#fff" font-size="11">Hoàn thành 100%</text>
+    <line x1="205" x2="860" y1="318" y2="318" stroke="#e9ecef"/><text x="225" y="346">Chương 2: JavaScript DOM</text><rect x="720" y="328" width="120" height="26" rx="13" fill="#0d6efd"/><text x="780" y="346" text-anchor="middle" fill="#fff" font-size="11">Đang học 85%</text>
+    <line x1="205" x2="860" y1="368" y2="368" stroke="#e9ecef"/><text x="225" y="396">Chương 3: CSS3 Hiện đại</text><rect x="720" y="378" width="120" height="26" rx="13" fill="#0dcaf0"/><text x="780" y="396" text-anchor="middle" fill="#212529" font-size="11">Đang học 70%</text>
+    <line x1="205" x2="860" y1="418" y2="418" stroke="#e9ecef"/><text x="225" y="446">Chương 4: Bootstrap 6</text><rect x="720" y="428" width="120" height="26" rx="13" fill="#ffc107"/><text x="780" y="446" text-anchor="middle" fill="#212529" font-size="11">Mới mở 50%</text>
+  </g>
+</svg>
