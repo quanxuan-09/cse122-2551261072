@@ -12,3 +12,7 @@ Carousel Bootstrap 6 kết hợp Nav Pills và Tab Content.
 - Tabs giới thiệu, lịch trình và chi phí chuyển nội dung bằng Tab API.
 - Giao diện giới hạn chiều rộng `900px` trên màn hình lớn.
 - Ba ảnh du lịch được lưu trong `ex28/images`.
+
+## Cách chạy
+
+Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
