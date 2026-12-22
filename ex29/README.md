@@ -12,3 +12,7 @@ Bảng kết quả học tập responsive kèm huy hiệu trạng thái và phâ
 - Bảng có `table-striped`, `table-hover`, `align-middle` và cuộn ngang trên mobile.
 - Huy hiệu đạt, thi lại dùng màu theme của Bootstrap 6.
 - Phân trang cho phép chuyển trạng thái `.active` bằng JavaScript module.
+
+## Cách chạy
+
+Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
