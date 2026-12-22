@@ -1,0 +1,10 @@
+.travel-container {
+    max-width: 900px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.carousel-inner .carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#eef2f7"/>
+  <text x="450" y="55" text-anchor="middle" fill="#0d6efd" font-family="Arial" font-size="28" font-weight="700">Khám phá điểm đến</text>
+  <rect x="105" y="82" width="690" height="360" rx="10" fill="#fff" stroke="#dfe3e8"/>
+  <rect x="125" y="102" width="650" height="320" fill="#7892a8"/>
+  <circle cx="360" cy="225" r="75" fill="#4e6a55"/><circle cx="520" cy="205" r="95" fill="#66806c"/>
+  <rect x="300" y="336" width="300" height="58" rx="7" fill="#111" opacity=".68"/>
+  <text x="450" y="358" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16" font-weight="700">Vịnh Hạ Long</text><text x="450" y="382" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12">Kỳ quan thiên nhiên thế giới</text>
+  <rect x="135" y="248" width="42" height="42" rx="8" fill="#e9ecef"/><text x="156" y="275" text-anchor="middle" fill="#6c757d" font-family="Arial">‹</text>
+  <rect x="723" y="248" width="42" height="42" rx="8" fill="#e9ecef"/><text x="744" y="275" text-anchor="middle" fill="#6c757d" font-family="Arial">›</text>
+  <circle cx="425" cy="470" r="5" fill="#0d6efd"/><circle cx="450" cy="470" r="5" fill="#adb5bd"/><circle cx="475" cy="470" r="5" fill="#adb5bd"/>
+  <g font-family="Arial" font-size="13">
+    <rect x="260" y="475" width="105" height="38" rx="19" fill="#0d6efd"/><text x="312" y="499" text-anchor="middle" fill="#fff">Giới thiệu</text>
+    <rect x="370" y="475" width="105" height="38" rx="19" fill="#f8f9fa"/><text x="422" y="499" text-anchor="middle" fill="#495057">Lịch trình</text>
+    <rect x="480" y="475" width="105" height="38" rx="19" fill="#f8f9fa"/><text x="532" y="499" text-anchor="middle" fill="#495057">Chi phí</text>
+  </g>
+  <rect x="135" y="530" width="630" height="46" rx="6" fill="#fff" stroke="#dfe3e8"/><text x="150" y="558" fill="#495057" font-family="Arial" font-size="12">Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.</text>
+</svg>
