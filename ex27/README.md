@@ -23,3 +23,7 @@ ex27/
 ├── images/
 └── screenshots/demo.svg
 ```
+
+## Cách chạy
+
+Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
