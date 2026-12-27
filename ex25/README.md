@@ -1,6 +1,6 @@
-# Bài 25: Trang du lịch với Bootstrap
+# Bài 25: Trang du lịch với Bootstrap 6
 
-Trang giới thiệu điểm đến du lịch sử dụng Navbar, Grid 12 cột và Card của Bootstrap.
+Trang giới thiệu điểm đến du lịch sử dụng Navbar, Drawer, Grid 12 cột và Card của Bootstrap 6.0.0-alpha.2.
 
 ## Ảnh demo
 
@@ -8,11 +8,13 @@ Trang giới thiệu điểm đến du lịch sử dụng Navbar, Grid 12 cột 
 
 ## Yêu cầu đã thực hiện
 
-- Thanh điều hướng Bootstrap có thương hiệu, menu chính và nút mở menu trên màn hình nhỏ.
-- Phần giới thiệu sử dụng khung nổi, tiêu đề và nút đặt tour.
-- Ba địa danh Vịnh Hạ Long, Thác Bản Giốc và Đỉnh Fansipan hiển thị trong lưới ba cột.
-- Card có ảnh, tiêu đề, mô tả và nút xem thêm.
-- Trang có footer nằm cuối và bố cục nền responsive.
+- Thanh điều hướng Bootstrap 6 (`lg:navbar-expand`, `data-bs-theme="dark"`) gồm thương hiệu `CSE.TLU Travel` và 3 mục: Trang chủ, Điểm đến, Liên hệ.
+- Menu di động sử dụng component Drawer (`<dialog class="drawer drawer-end" id="menu">`).
+- Phần giới thiệu sử dụng khung nổi với tiêu đề và mô tả.
+- Ba địa danh Vịnh Hạ Long, Thác Bản Giốc và Đỉnh Fansipan hiển thị trong lưới 3 cột (`row g-7`, `md:col-4`).
+- Card có ảnh (kèm `width`/`height`), tiêu đề, mô tả và nút xem thêm (`btn-outline theme-primary`).
+- JavaScript (`js/script.js`) xử lý đóng drawer khi chọn mục điều hướng.
+- Footer chuẩn Bootstrap 6: `© 2026 CSE.TLU - Bootstrap 6`.
 
 ## Cấu trúc
 
@@ -22,6 +24,8 @@ ex25/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/
+│   └── script.js
 ├── images/
 │   ├── 1-vinh-ha-long.jpg
 │   ├── 3-thac-ban-gioc.jpg
@@ -30,6 +34,16 @@ ex25/
     └── demo.svg
 ```
 
-## Cách chạy
+## Cài đặt & Cách chạy
 
-Mở `index.html` bằng trình duyệt hoặc dùng Live Server trong VS Code.
+```bash
+git clone https://github.com/quanxuan-09/cse122-2551261072.git
+cd cse122-2551261072/ex25
+```
+
+Mở tệp `index.html` bằng trình duyệt hoặc chạy bằng **Live Server** trong VS Code.
+
+## Tác giả
+
+- Mã sinh viên: `2551261072`
+- Repository: `https://github.com/quanxuan-09/cse122-2551261072`
